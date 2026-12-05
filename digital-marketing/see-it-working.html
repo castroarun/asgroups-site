@@ -102,6 +102,9 @@ a{color:#E3C77A}a:hover{color:#fff}
 .otab th{font-size:12px;color:#6B675E;font-weight:600}
 @media (max-width:700px){.dbsec{padding:20px 18px 64px}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpis strong{font-size:24px}.dbside{flex-basis:100%;flex-direction:row;overflow-x:auto;padding:10px}.dbside b{display:none}.dbside span{white-space:nowrap}.bars>div,.funnel>div{grid-template-columns:96px minmax(0,1fr) 36px}.otab{font-size:12.5px}.otab th,.otab td{padding:8px 8px}}
 @media (prefers-reduced-motion:reduce){.bars i::after,.funnel i::after{transform:scaleX(1);transition:none}}
+.seen{display:flex;align-items:baseline;gap:4px 8px;flex-wrap:wrap;padding:9px 14px 8px;background:#C9A13B;color:#0A0A0C;font:500 12px/1.3 Inter,sans-serif}
+.seen b{font-weight:700;font-size:12.5px}.seen span{opacity:.8}.seen em{margin-left:auto;font-style:normal;font-size:9.5px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;opacity:.65}
+.ph .seen{padding-top:11px}.wah span{display:flex;flex-direction:column;line-height:1.2}.wah small{font-size:11px;font-weight:400;color:#8696A0;margin-top:2px}
 </style>
 </head>
 <body>
@@ -165,7 +168,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <div class="who"><span><b style="background: #C9A13B"></b>We run the check</span><span><b style="background: #7FA6E8"></b>You read one page</span></div>
 </div>
 <div class="scr">
-<span class="tag">Sample</span>
+<div class="seen"><b>Dr. Meena receives this on WhatsApp</b><span>The health check report</span><em>Sample</em></div>
 <div style="padding: 22px 22px 8px; font-weight: 700; font-size: 16px">Google health check</div>
 <div style="padding: 0 22px; font-size: 12.5px; color: #6B675E">Neem Tree Dental vs 3 clinics within 2 km</div>
 <div style="padding: 16px 22px 22px; display: flex; flex-direction: column; gap: 12px; font-size: 13px">
@@ -192,7 +195,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <div class="who"><span><b style="background: #C9A13B"></b>We set up and write</span><span><b style="background: #7FA6E8"></b>You give access, approve once</span></div>
 </div>
 <div class="scr">
-<span class="tag">Sample</span>
+<div class="seen"><b>Shared with Dr. Meena</b><span>Our week-1 setup checklist</span><em>Sample</em></div>
 <div style="padding: 22px 22px 6px; font-weight: 700; font-size: 16px">Setup checklist</div>
 <div style="padding: 0 22px; font-size: 12.5px; color: #6B675E">Neem Tree Dental · Week 1</div>
 <div style="padding: 16px 22px 24px; display: flex; flex-direction: column; gap: 11px; font-size: 13.5px">
@@ -221,7 +224,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <div class="who"><span><b style="background: #C9A13B"></b>We fix and post weekly</span><span><b style="background: #E59AB7"></b>Patient searches nearby</span></div>
 </div>
 <div class="ph">
-<span class="tag">Sample</span>
+<div class="seen"><b>Priya&#39;s phone</b><span>The patient, searching Google Maps</span><em>Sample</em></div>
 <div style="background: #fff; color: #202124; min-height: 470px">
 <div style="height: 120px; background: linear-gradient(135deg,#d7e8d0,#b9d3e8); position: relative"><span style="position: absolute; left: 50%; top: 52%; width: 18px; height: 18px; margin: -9px; border-radius: 50%; background: #EA4335; border: 3px solid #fff; animation: pulse 2s infinite"></span></div>
 <div style="padding: 14px 16px">
@@ -256,13 +259,13 @@ a{color:#E3C77A}a:hover{color:#fff}
 <div class="tx">
 <div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
 <h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Every enquiry answered at once</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">A new patient messages at 9 pm. They get an instant reply with timings and a booking link, so they don't move on to the next clinic. The enquiry is saved and tagged, so the clinic knows who to call first in the morning.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">A new patient messages at 9 pm. They get an instant reply with timings and a booking link, so they don't move on to the next clinic. At the same moment the enquiry appears on the clinic's dashboard, tagged, so the front desk knows who to call first in the morning.</p>
 <div class="who"><span><b style="background: #9AA0AA"></b>Platform replies instantly</span><span><b style="background: #7FA6E8"></b>Your staff follow up</span></div>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: center">
 <div class="ph">
-<span class="tag">Sample</span>
-<div class="wah"><i>NT</i>Neem Tree Dental</div>
+<div class="seen"><b>Karthik&#39;s phone</b><span>A new patient asking a question</span><em>Sample</em></div>
+<div class="wah"><i>NT</i><span>Neem Tree Dental<small>Business account</small></span></div>
 <div class="wab">
 <div class="bo an" style="animation-delay: .3s">Hi, do you do braces? How much roughly?<small>9:04 pm</small></div>
 <div class="bi an" style="animation-delay: 1.6s">Hi! Yes, Dr. Meena does braces. Consultation is ₹[PRICE] and she explains all options. We're open 10 am to 8 pm, Mon to Sat.<span class="btn">Book a consultation</span><small>9:04 pm</small></div>
@@ -270,6 +273,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 </div>
 </div>
 <div class="scr an" style="animation-delay: 4.2s; width: 230px">
+<div class="seen"><b>Clinic&#39;s dashboard</b><span>What the front desk sees</span><em>Sample</em></div>
 <div style="padding: 16px 16px 6px; font-weight: 700; font-size: 14px">New enquiry</div>
 <div style="padding: 0 16px 16px; display: flex; flex-direction: column; gap: 7px; font-size: 12.5px">
 <div>Karthik R. · +91 98xxx xxx21</div>
@@ -296,8 +300,8 @@ a{color:#E3C77A}a:hover{color:#fff}
 <div class="who"><span><b style="background: #9AA0AA"></b>Platform sends reminders</span><span><b style="background: #E59AB7"></b>Patient taps to confirm</span></div>
 </div>
 <div class="ph">
-<span class="tag">Sample</span>
-<div class="wah"><i>NT</i>Neem Tree Dental</div>
+<div class="seen"><b>Priya&#39;s phone</b><span>The patient</span><em>Sample</em></div>
+<div class="wah"><i>NT</i><span>Neem Tree Dental<small>Business account</small></span></div>
 <div class="wab">
 <div class="bi an" style="animation-delay: .3s">Hi Priya, a reminder: your appointment with Dr. Meena is tomorrow, Thursday, at 5:30 pm.<br><br>Reply 1 to confirm or 2 to change the time.<small>6:00 pm</small></div>
 <div class="bo an" style="animation-delay: 2s">1<small>6:12 pm</small></div>
@@ -322,8 +326,8 @@ a{color:#E3C77A}a:hover{color:#fff}
 <div class="who"><span><b style="background: #9AA0AA"></b>Platform checks in</span><span><b style="background: #E59AB7"></b>Patient reviews</span><span><b style="background: #7FA6E8"></b>You approve replies</span></div>
 </div>
 <div class="ph">
-<span class="tag">Sample</span>
-<div class="wah"><i>NT</i>Neem Tree Dental</div>
+<div class="seen"><b>Priya&#39;s phone</b><span>The patient</span><em>Sample</em></div>
+<div class="wah"><i>NT</i><span>Neem Tree Dental<small>Business account</small></span></div>
 <div class="wab">
 <div class="bi an" style="animation-delay: .3s">Hi Priya, thank you for visiting today. How was everything?<small>8:10 pm</small></div>
 <div class="bo an" style="animation-delay: 1.6s">Very gentle, my tooth feels much better!<small>8:31 pm</small></div>
@@ -340,12 +344,12 @@ a{color:#E3C77A}a:hover{color:#fff}
 <div class="tx">
 <div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">02</div>
 <h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">If something went wrong, you hear first</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">When a patient replies with a problem, Dr. Meena gets an alert on her phone with their number. She calls them back, and two days later the platform checks in with the patient again.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">When a patient replies with a problem, Dr. Meena gets an alert from us on her own WhatsApp, with their number. She calls them back, and two days later the platform checks in with the patient again.</p>
 <div class="who"><span><b style="background: #9AA0AA"></b>Platform alerts you</span><span><b style="background: #7FA6E8"></b>You call back</span></div>
 </div>
 <div class="ph">
-<span class="tag">Sample</span>
-<div class="wah" style="background: #13224F"><i>AS</i>Alerts for Dr. Meena</div>
+<div class="seen"><b>Dr. Meena&#39;s phone</b><span>The clinic owner</span><em>Sample</em></div>
+<div class="wah" style="background: #13224F"><i>AS</i><span>AS Groups alerts<small>Business account</small></span></div>
 <div class="wab" style="background: #0E1530">
 <div class="bi an" style="animation-delay: .3s; background: #1B2A5C"><b style="color: #E3C77A">Unhappy patient</b><br>Ravi K. replied: "Waited 40 minutes past my time."<br><br>Please call him today: +91 97xxx xxx08<span class="btn" style="color: #E3C77A">Mark as called</span><small>8:45 pm</small></div>
 <div class="bi an" style="animation-delay: 2.4s; background: #1B2A5C">Done. We'll check in with Ravi on Saturday.<small>Next day, 11:20 am</small></div>
@@ -370,8 +374,8 @@ a{color:#E3C77A}a:hover{color:#fff}
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: center">
 <div class="ph">
-<span class="tag">Sample</span>
-<div class="wah"><i>NT</i>Neem Tree Dental</div>
+<div class="seen"><b>Arun&#39;s phone</b><span>The patient</span><em>Sample</em></div>
+<div class="wah"><i>NT</i><span>Neem Tree Dental<small>Business account</small></span></div>
 <div class="wab">
 <div class="bi an" style="animation-delay: .3s">Hi Arun, it's been 6 months since your cleaning. Book a visit this month and your check-up is free.<span class="btn">Book a slot</span><small>10:02 am</small></div>
 <div class="bo an" style="animation-delay: 2s">Booked for Saturday 11 am. Thanks!<small>10:16 am</small></div>
@@ -379,6 +383,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 </div>
 </div>
 <div class="scr" style="width: 250px">
+<div class="seen"><b>Clinic&#39;s dashboard</b><span>Arun&#39;s patient record</span><em>Sample</em></div>
 <div style="padding: 16px 16px 4px; font-weight: 700; font-size: 14px">Arun S. · activity</div>
 <div style="padding: 0 16px 6px; font-size: 11.5px; color: #6B675E">"Six-month check-up" offer</div>
 <div style="padding: 8px 16px 18px; display: flex; flex-direction: column; gap: 10px; font-size: 12.5px">
@@ -404,8 +409,8 @@ a{color:#E3C77A}a:hover{color:#fff}
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: center">
 <div class="ph">
-<span class="tag">Sample</span>
-<div class="wah" style="background: #13224F"><i>AS</i>AS Groups · for approval</div>
+<div class="seen"><b>Dr. Meena&#39;s phone</b><span>The clinic owner</span><em>Sample</em></div>
+<div class="wah" style="background: #13224F"><i>AS</i><span>AS Groups<small>Business account</small></span></div>
 <div class="wab" style="background: #0E1530; min-height: 300px">
 <div class="bi an" style="animation-delay: .3s; background: #1B2A5C">Pongal offer, draft for your OK:<br><br>"Happy Pongal from Neem Tree Dental! This week, bring the family: check-ups for four at the price of three."<br><br>Reply YES to send, or tell us what to change.<small>11:00 am</small></div>
 <div class="bo an" style="animation-delay: 2s">YES<small>11:08 am</small></div>
@@ -413,8 +418,8 @@ a{color:#E3C77A}a:hover{color:#fff}
 </div>
 </div>
 <div class="ph">
-<span class="tag">Sample</span>
-<div class="wah"><i>NT</i>Neem Tree Dental</div>
+<div class="seen"><b>A patient&#39;s phone</b><span>Patients who agreed to offers</span><em>Sample</em></div>
+<div class="wah"><i>NT</i><span>Neem Tree Dental<small>Business account</small></span></div>
 <div class="wab" style="min-height: 300px">
 <div class="bi an" style="animation-delay: 4s">Happy Pongal from Neem Tree Dental! This week, bring the family: check-ups for four at the price of three.<span class="btn">Book a family slot</span><small>11:09 am</small></div>
 <div class="bi an" style="animation-delay: 5s; opacity: .7; font-size: 12px">Reply STOP to stop offers.<small>11:09 am</small></div>
@@ -439,14 +444,15 @@ a{color:#E3C77A}a:hover{color:#fff}
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: center">
 <div class="ph">
-<span class="tag">Sample</span>
-<div class="wah"><i>D</i>Divya (Priya's friend)</div>
+<div class="seen"><b>Divya&#39;s phone</b><span>Priya&#39;s friend, a new patient</span><em>Sample</em></div>
+<div class="wah"><i>NT</i><span>Neem Tree Dental<small>Business account</small></span></div>
 <div class="wab" style="min-height: 250px">
 <div class="bo an" style="animation-delay: .3s">Hi, Priya referred me. Code PRIYA10. I'd like to book a check-up.<small>7:40 pm</small></div>
 <div class="bi an" style="animation-delay: 1.8s">Welcome, Divya! Your code gives you 10% off your first visit.<span class="btn">Book a slot</span><small>7:40 pm</small></div>
 </div>
 </div>
 <div class="scr" style="width: 250px">
+<div class="seen"><b>Front desk screen</b><span>Staff check the code at the counter</span><em>Sample</em></div>
 <div style="padding: 16px 16px 4px; font-weight: 700; font-size: 14px">Front desk · check a code</div>
 <div style="margin: 10px 16px; border: 1px solid #D9D2C2; border-radius: 10px; padding: 9px 12px; font-weight: 600; letter-spacing: 1px">PRIYA10</div>
 <div class="an" style="animation-delay: 1s; margin: 0 16px; padding: 10px 12px; border-radius: 10px; background: #DDF1E5; color: #12513A; font-size: 12.5px; line-height: 1.5"><b>Valid · first visit</b><br>Referred by Priya S.<br>10% off for Divya</div>
@@ -537,8 +543,8 @@ a{color:#E3C77A}a:hover{color:#fff}
 <div class="who"><span><b style="background: #C9A13B"></b>We review with you</span><span><b style="background: #9AA0AA"></b>Platform builds the report</span></div>
 </div>
 <div class="ph">
-<span class="tag">Sample</span>
-<div class="wah" style="background: #13224F"><i>AS</i>AS Groups · Monthly report</div>
+<div class="seen"><b>Dr. Meena&#39;s phone</b><span>The clinic owner</span><em>Sample</em></div>
+<div class="wah" style="background: #13224F"><i>AS</i><span>AS Groups<small>Business account</small></span></div>
 <div class="wab" style="background: #0E1530">
 <div class="bi an" style="animation-delay: .3s; background: #1B2A5C; max-width: 100%; width: 100%; box-sizing: border-box">
 <b style="color: #E3C77A">Neem Tree Dental · March</b>
