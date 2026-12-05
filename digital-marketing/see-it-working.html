@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>See it working: a sample business, step by step — AS Groups</title>
+<meta name="description" content="A step-by-step sample of how AS Groups grows a local business: Google profile, instant replies, reminders, reviews, offers, referrals and a monthly report.">
+<meta name="theme-color" content="#0A0A0C">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<style>
+.pback{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 16px 0 11px;margin-right:14px;border-radius:999px;background:#C9A13B;color:#0A0A0C;font:600 13.5px Inter,sans-serif;text-decoration:none;white-space:nowrap;animation:pbPulse 2.6s ease-out infinite;transition:background .25s}
+.pback::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-120%);animation:pbShine 3.2s ease-in-out infinite}
+.pback svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s}
+.pback:hover{background:#E3C77A;color:#0A0A0C}
+.pback:hover svg{transform:translateX(-3px)}
+@keyframes pbPulse{0%{box-shadow:0 0 0 0 rgba(227,199,122,.55),0 0 20px rgba(201,161,59,.35)}70%{box-shadow:0 0 0 12px rgba(227,199,122,0),0 0 26px rgba(201,161,59,.45)}100%{box-shadow:0 0 0 0 rgba(227,199,122,0),0 0 20px rgba(201,161,59,.35)}}
+@keyframes pbShine{0%,55%{transform:translateX(-120%)}85%,100%{transform:translateX(120%)}}
+@media (max-width:899px){.pback{width:36px;padding:0;justify-content:center;margin-right:10px}.pback span{display:none}}
+@media (prefers-reduced-motion:reduce){.pback,.pback::after{animation:none}}
+</style>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@200;300;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+body{margin:0;background:#0A0A0C}
+a{color:#E3C77A}a:hover{color:#fff}
+.ph{width:300px;flex:none;border-radius:38px;background:#0B141A;border:7px solid #26262C;box-shadow:0 30px 70px rgba(0,0,0,.55);overflow:hidden;font-family:Inter,sans-serif;position:relative}
+.wah{display:flex;align-items:center;gap:10px;padding:16px 14px 12px;background:#1F2C34;color:#E9EDEF;font-size:14px;font-weight:600}
+.wah i{width:32px;height:32px;border-radius:50%;background:#C9A13B;display:grid;place-items:center;font-style:normal;color:#0A0A0C;font-size:13px;font-weight:700}
+.wab{padding:14px 12px 20px;display:flex;flex-direction:column;gap:8px;min-height:330px}
+.bi,.bo{max-width:86%;color:#E9EDEF;padding:8px 11px;font-size:13.5px;line-height:1.42;box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.bi{align-self:flex-start;background:#1F2C34;border-radius:12px 12px 12px 4px}.bo{align-self:flex-end;background:#005C4B;border-radius:12px 12px 4px 12px}
+.bi small,.bo small{display:block;font-size:10.5px;opacity:.6;text-align:right;margin-top:3px}
+.btn{display:block;margin-top:8px;text-align:center;border-top:1px solid rgba(255,255,255,.15);padding-top:7px;color:#53BDEB;font-weight:600}
+.an{opacity:0;animation:up 10s infinite}
+@keyframes up{0%{opacity:0;transform:translateY(10px)}5%,92%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(201,161,59,0)}0%,100%{box-shadow:0 0 0 0 rgba(201,161,59,.55)}}
+@keyframes grow{0%,10%{transform:scaleX(.05)}35%,92%{transform:scaleX(1)}100%{transform:scaleX(.05)}}
+.scr{width:340px;flex:none;border-radius:20px;background:#F6F3EC;color:#16130B;font-family:Inter,sans-serif;box-shadow:0 30px 70px rgba(0,0,0,.55);overflow:hidden;position:relative}
+.tag{position:absolute;top:10px;right:10px;z-index:2;font:600 10px Inter,sans-serif;letter-spacing:1.4px;text-transform:uppercase;background:#C9A13B;color:#0A0A0C;padding:3px 8px;border-radius:99px}
+.step{display:flex;flex-wrap:wrap;gap:56px;align-items:center;justify-content:space-between;max-width:1180px;margin:0 auto;padding:96px 32px}
+.tx{flex:1 1 420px;min-width:0;color:#F2EFE8;font-family:Inter,sans-serif}
+.who{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.who span{display:inline-flex;align-items:center;gap:7px;font-size:13px;color:#C9C6BE;border:1px solid rgba(255,255,255,.14);border-radius:99px;padding:5px 12px 5px 9px}.who b{width:9px;height:9px;border-radius:50%;display:inline-block}
+.jr{animation:jr 8s infinite}.jr:hover{border-color:#C9A13B!important;transform:translateY(-3px)}
+@keyframes jr{0%,8%{border-color:rgba(255,255,255,.12)}3%{border-color:#C9A13B;box-shadow:0 0 0 3px rgba(201,161,59,.25)}}
+@media (prefers-reduced-motion:reduce){.an{animation:none;opacity:1}*{animation:none!important}}
+@media (max-width:700px){.step{padding:64px 18px;gap:36px}.ph,.scr{margin:0 auto}}
+</style>
+
+<style>@media (max-width:700px){.flownav{max-width:none!important;padding:28px 18px 8px!important}.flownav>p{display:none}.flownav>div:nth-of-type(2){flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;margin:0 -18px;padding:0 18px 6px}.flownav>div:nth-of-type(2)::-webkit-scrollbar{display:none}.flownav button{flex:0 0 auto!important;white-space:nowrap}}
+</style>
+</head>
+<body>
+
+<div style="background: #0A0A0C; color: #F2EFE8; font-family: Inter, sans-serif; min-height: 100vh">
+
+<header style="position: sticky; top: 0; z-index: 10; background: rgba(10,10,12,.88); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255,255,255,.1)">
+<div style="max-width: 1180px; margin: 0 auto; padding: 12px 24px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap">
+<a class="pback" href="/digital-marketing/growth" aria-label="Back to the detailed view"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>Detailed view</span></a>
+<a href="/" style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 17px; color: #F2EFE8; text-decoration: none">AS Groups <span style="font-family: Inter, sans-serif; font-weight: 500; font-size: 13px; color: #E3C77A; padding-left: 10px; border-left: 1px solid rgba(255,255,255,.25)">Digital Marketing</span></a>
+<a href="https://wa.me/917305579137?text=Hi%2C%20I%27d%20like%20the%20free%20Google%20health%20check" style="margin-left: auto; display: inline-flex; align-items: center; height: 40px; padding: 0 18px; border-radius: 99px; background: #25D366; color: #06210F; font-weight: 600; font-size: 14px; text-decoration: none">Free health check on WhatsApp</a>
+</div>
+</header>
+
+<section style="max-width: 1180px; margin: 0 auto; padding: 110px 32px 70px">
+<p style="display: inline-block; margin: 0 0 22px; font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #0A0A0C; background: #E3C77A; padding: 5px 12px; border-radius: 99px">Sample walkthrough · the clinic, names and numbers are made up</p>
+<h1 style="margin: 0; max-width: 16ch; font-family: Manrope, sans-serif; font-weight: 200; font-size: 68px; line-height: 1.04; letter-spacing: -2.5px">See exactly what happens, <em style="font-family: 'Instrument Serif', serif; font-weight: 400; color: #E3C77A; letter-spacing: 0">step by step.</em></h1>
+<p style="margin: 24px 0 0; max-width: 62ch; font-size: 18px; line-height: 1.6; color: #A6A6AF">We follow one sample business, a small dental clinic on a quiet side street, through its first months with us. At each step you see what we do, what you do, and the exact screen or message that appears. Pick a flow on the left, or open All to see how they join up.</p>
+<div style="margin-top: 40px; display: flex; flex-wrap: wrap; gap: 16px; align-items: stretch">
+<div style="flex: 1 1 320px; background: #15151A; border: 1px solid rgba(255,255,255,.1); border-radius: 18px; padding: 22px 24px">
+<div style="font-size: 12px; letter-spacing: 1.6px; text-transform: uppercase; color: #E3C77A; font-weight: 600">The sample business</div>
+<div style="font-family: Manrope, sans-serif; font-weight: 600; font-size: 22px; margin-top: 8px">Neem Tree Dental</div>
+<div style="color: #A6A6AF; font-size: 15px; margin-top: 6px; line-height: 1.55">Run by Dr. Meena. Good dentist, loyal patients, but hard to find from the main road. Few Google reviews, and patients come back only when something hurts.</div>
+</div>
+<div style="flex: 1 1 320px; display: flex; flex-wrap: wrap; gap: 8px; align-content: center">
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: #C9C6BE; border: 1px solid rgba(255,255,255,.14); border-radius: 99px; padding: 7px 14px 7px 11px"><b style="width: 10px; height: 10px; border-radius: 50%; background: #C9A13B; display: inline-block"></b>We (AS Groups)</span>
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: #C9C6BE; border: 1px solid rgba(255,255,255,.14); border-radius: 99px; padding: 7px 14px 7px 11px"><b style="width: 10px; height: 10px; border-radius: 50%; background: #9AA0AA; display: inline-block"></b>Our platform, automatically</span>
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: #C9C6BE; border: 1px solid rgba(255,255,255,.14); border-radius: 99px; padding: 7px 14px 7px 11px"><b style="width: 10px; height: 10px; border-radius: 50%; background: #7FA6E8; display: inline-block"></b>You and your staff</span>
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: #C9C6BE; border: 1px solid rgba(255,255,255,.14); border-radius: 99px; padding: 7px 14px 7px 11px"><b style="width: 10px; height: 10px; border-radius: 50%; background: #E59AB7; display: inline-block"></b>Your customer</span>
+</div>
+</div>
+</section>
+
+<div id="flows-top" style="scroll-margin-top: 70px; display: flex; flex-wrap: wrap; align-items: flex-start; border-top: 1px solid rgba(255,255,255,.08)">
+<nav class="flownav" aria-label="Flows" style="flex: 1 1 240px; max-width: 300px; box-sizing: border-box; padding: 40px 0 24px 32px">
+<div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600; margin-bottom: 12px">Flows</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px">
+<div id="tabs" style="display: contents"></div>
+</div>
+<p style="margin: 18px 0 0; font-size: 13px; line-height: 1.55; color: #8A8A93">Each tab is one flow. Flows that don't fit a business, such as appointments for a sweet shop, can be left out.</p>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0">
+<div data-flow="all">
+<section style="max-width: 1180px; margin: 0 auto; padding: 56px 32px 24px">
+<div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600">All flows together</div>
+<h2 style="margin: 8px 0 10px; font-family: Manrope, sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -1px">One patient, one record, <em style="font-family: 'Instrument Serif', serif; font-weight: 400; color: #E3C77A; letter-spacing: 0">every flow joined up.</em></h2>
+<p style="margin: 0; max-width: 64ch; font-size: 17px; line-height: 1.6; color: #A6A6AF">Follow Priya, one sample patient, through the flows. Each step feeds the same patient record, so the report at the end can show which message brought her back and who she referred. Tap a step to open its flow.</p>
+<div style="margin-top: 30px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px">
+<div id="journey" style="display: contents"></div>
+</div>
+</section>
+</div>
+<div data-flow="start">
+<div>
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 32px 0"><div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600">Flow</div><div style="font-family: Manrope, sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -1px; margin-top: 6px">Getting started</div></div>
+<!-- 1 health check -->
+<section style="background: #0F0F13; border-top: 1px solid rgba(255,255,255,.06)">
+<div class="step">
+<div class="tx">
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
+<h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">A free Google health check</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">Before any payment, we check how the clinic looks on Google next to three clinics nearby: rating, number of reviews, photos, hours and whether people can message it. Dr. Meena gets this one page on WhatsApp.</p>
+<div class="who"><span><b style="background: #C9A13B"></b>We run the check</span><span><b style="background: #7FA6E8"></b>You read one page</span></div>
+</div>
+<div class="scr">
+<span class="tag">Sample</span>
+<div style="padding: 22px 22px 8px; font-weight: 700; font-size: 16px">Google health check</div>
+<div style="padding: 0 22px; font-size: 12.5px; color: #6B675E">Neem Tree Dental vs 3 clinics within 2 km</div>
+<div style="padding: 16px 22px 22px; display: flex; flex-direction: column; gap: 12px; font-size: 13px">
+<div style="display: grid; grid-template-columns: 96px minmax(0,1fr) 44px; gap: 10px; align-items: center"><span>Reviews</span><span style="height: 8px; border-radius: 6px; background: #E2DCCD; position: relative; overflow: hidden"><i style="position: absolute; inset: 0 85% 0 0; background: #C2417A; border-radius: 6px"></i></span><b>18</b></div>
+<div style="display: grid; grid-template-columns: 96px minmax(0,1fr) 44px; gap: 10px; align-items: center; color: #6B675E"><span>Nearby avg.</span><span style="height: 8px; border-radius: 6px; background: #E2DCCD; position: relative; overflow: hidden"><i style="position: absolute; inset: 0 0 0 0; background: #9C978B; border-radius: 6px"></i></span><b>120</b></div>
+<div style="display: grid; grid-template-columns: 96px minmax(0,1fr) 44px; gap: 10px; align-items: center"><span>Photos</span><span style="height: 8px; border-radius: 6px; background: #E2DCCD; position: relative; overflow: hidden"><i style="position: absolute; inset: 0 90% 0 0; background: #C2417A; border-radius: 6px"></i></span><b>4</b></div>
+<div style="border-top: 1px solid #E2DCCD; padding-top: 12px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; gap: 8px"><span style="color: #C2417A; font-weight: 700">✕</span>Sunday hours missing</div>
+<div style="display: flex; gap: 8px"><span style="color: #C2417A; font-weight: 700">✕</span>No reply to the last 6 reviews</div>
+<div style="display: flex; gap: 8px"><span style="color: #1F8A57; font-weight: 700">✓</span>Address and phone correct</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 2 setup -->
+<section style="background: #0A0A0C">
+<div class="step" style="flex-direction: row-reverse">
+<div class="tx">
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">02</div>
+<h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Week 1: we set everything up</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">Dr. Meena gives us manager access to Google and connects the clinic's WhatsApp number. We write every message in Tamil and English, she approves them once, and her existing patient list goes in from one Excel file. All accounts stay in her name.</p>
+<div class="who"><span><b style="background: #C9A13B"></b>We set up and write</span><span><b style="background: #7FA6E8"></b>You give access, approve once</span></div>
+</div>
+<div class="scr">
+<span class="tag">Sample</span>
+<div style="padding: 22px 22px 6px; font-weight: 700; font-size: 16px">Setup checklist</div>
+<div style="padding: 0 22px; font-size: 12.5px; color: #6B675E">Neem Tree Dental · Week 1</div>
+<div style="padding: 16px 22px 24px; display: flex; flex-direction: column; gap: 11px; font-size: 13.5px">
+<div class="an" style="animation-delay: .2s; display: flex; gap: 10px; align-items: center"><span style="width: 22px; height: 22px; border-radius: 50%; background: #13224F; color: #E3C77A; display: grid; place-items: center; font-size: 12px">✓</span>Google profile: manager access</div>
+<div class="an" style="animation-delay: .8s; display: flex; gap: 10px; align-items: center"><span style="width: 22px; height: 22px; border-radius: 50%; background: #13224F; color: #E3C77A; display: grid; place-items: center; font-size: 12px">✓</span>Clinic WhatsApp number connected</div>
+<div class="an" style="animation-delay: 1.4s; display: flex; gap: 10px; align-items: center"><span style="width: 22px; height: 22px; border-radius: 50%; background: #13224F; color: #E3C77A; display: grid; place-items: center; font-size: 12px">✓</span>Messages approved, Tamil and English</div>
+<div class="an" style="animation-delay: 2s; display: flex; gap: 10px; align-items: center"><span style="width: 22px; height: 22px; border-radius: 50%; background: #13224F; color: #E3C77A; display: grid; place-items: center; font-size: 12px">✓</span>Patient list loaded (with consent)</div>
+<div class="an" style="animation-delay: 2.6s; display: flex; gap: 10px; align-items: center"><span style="width: 22px; height: 22px; border-radius: 50%; background: #13224F; color: #E3C77A; display: grid; place-items: center; font-size: 12px">✓</span>Counter QR standee delivered</div>
+</div>
+</div>
+</div>
+</section>
+
+</div>
+</div>
+<div data-flow="found">
+<div>
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 32px 0"><div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600">Flow</div><div style="font-family: Manrope, sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -1px; margin-top: 6px">Get found on Google</div></div>
+<!-- 3 get found -->
+<section style="background: #0F0F13">
+<div class="step">
+<div class="tx">
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
+<h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Get found, even on a side street</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">We complete the Google profile: hours, photos, services and a weekly post. Someone searching "dentist near me" now sees a complete, active clinic with one-tap Call, Directions and WhatsApp.</p>
+<div class="who"><span><b style="background: #C9A13B"></b>We fix and post weekly</span><span><b style="background: #E59AB7"></b>Patient searches nearby</span></div>
+</div>
+<div class="ph">
+<span class="tag">Sample</span>
+<div style="background: #fff; color: #202124; min-height: 470px">
+<div style="height: 120px; background: linear-gradient(135deg,#d7e8d0,#b9d3e8); position: relative"><span style="position: absolute; left: 50%; top: 52%; width: 18px; height: 18px; margin: -9px; border-radius: 50%; background: #EA4335; border: 3px solid #fff; animation: pulse 2s infinite"></span></div>
+<div style="padding: 14px 16px">
+<div style="font-size: 18px; font-weight: 600">Neem Tree Dental</div>
+<div style="font-size: 12.5px; color: #5f6368; margin-top: 3px">Dental clinic · Open now · Closes 8 pm</div>
+<div style="display: flex; gap: 8px; margin-top: 12px">
+<span style="flex: 1; text-align: center; font-size: 12px; font-weight: 600; color: #1a73e8; border: 1px solid #dadce0; border-radius: 99px; padding: 7px 0">Call</span>
+<span style="flex: 1; text-align: center; font-size: 12px; font-weight: 600; color: #fff; background: #1a73e8; border-radius: 99px; padding: 7px 0">Directions</span>
+<span style="flex: 1; text-align: center; font-size: 12px; font-weight: 600; color: #1F8A57; border: 1px solid #dadce0; border-radius: 99px; padding: 7px 0">WhatsApp</span>
+</div>
+<div class="an" style="animation-delay: .6s; margin-top: 14px; border: 1px solid #dadce0; border-radius: 12px; padding: 10px 12px">
+<div style="font-size: 11px; color: #5f6368">Update · this week</div>
+<div style="font-size: 13px; margin-top: 4px; line-height: 1.4">Free dental check-up for children this Sunday, 10 am to 1 pm.</div>
+<div style="font-size: 12px; color: #1a73e8; font-weight: 600; margin-top: 6px">Book on WhatsApp</div>
+</div>
+<div style="display: flex; gap: 6px; margin-top: 12px"><span style="flex: 1; height: 56px; border-radius: 8px; background: #e8e2d4"></span><span style="flex: 1; height: 56px; border-radius: 8px; background: #d9e3e8"></span><span style="flex: 1; height: 56px; border-radius: 8px; background: #e4dbe3"></span></div>
+<div style="font-size: 11px; color: #5f6368; margin-top: 6px">Photos added by the owner</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+</div>
+</div>
+<div data-flow="enquiries">
+<div>
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 32px 0"><div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600">Flow</div><div style="font-family: Manrope, sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -1px; margin-top: 6px">Enquiries and instant replies</div></div>
+<!-- 4 instant reply -->
+<section style="background: #0A0A0C">
+<div class="step" style="flex-direction: row-reverse">
+<div class="tx">
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
+<h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Every enquiry answered at once</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">A new patient messages at 9 pm. They get an instant reply with timings and a booking link, so they don't move on to the next clinic. The enquiry is saved and tagged, so the clinic knows who to call first in the morning.</p>
+<div class="who"><span><b style="background: #9AA0AA"></b>Platform replies instantly</span><span><b style="background: #7FA6E8"></b>Your staff follow up</span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: center">
+<div class="ph">
+<span class="tag">Sample</span>
+<div class="wah"><i>NT</i>Neem Tree Dental</div>
+<div class="wab">
+<div class="bo an" style="animation-delay: .3s">Hi, do you do braces? How much roughly?<small>9:04 pm</small></div>
+<div class="bi an" style="animation-delay: 1.6s">Hi! Yes, Dr. Meena does braces. Consultation is ₹[PRICE] and she explains all options. We're open 10 am to 8 pm, Mon to Sat.<span class="btn">Book a consultation</span><small>9:04 pm</small></div>
+<div class="bi an" style="animation-delay: 3s">Our team will call you tomorrow morning too.<small>9:04 pm</small></div>
+</div>
+</div>
+<div class="scr an" style="animation-delay: 4.2s; width: 230px">
+<div style="padding: 16px 16px 6px; font-weight: 700; font-size: 14px">New enquiry</div>
+<div style="padding: 0 16px 16px; display: flex; flex-direction: column; gap: 7px; font-size: 12.5px">
+<div>Karthik R. · +91 98xxx xxx21</div>
+<div style="display: flex; flex-wrap: wrap; gap: 5px"><span style="background: #13224F; color: #E3C77A; padding: 3px 8px; border-radius: 99px">Braces</span><span style="background: #E2DCCD; padding: 3px 8px; border-radius: 99px">From Google</span><span style="background: #F4D6E2; padding: 3px 8px; border-radius: 99px">Asked price</span></div>
+<div style="color: #6B675E">Call back: tomorrow 10 am</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+</div>
+</div>
+<div data-flow="appointments">
+<div>
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 32px 0"><div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600">Flow</div><div style="font-family: Manrope, sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -1px; margin-top: 6px">Appointments and reminders</div></div>
+<!-- 5 appointment reminder -->
+<section style="background: #0F0F13">
+<div class="step">
+<div class="tx">
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
+<h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Reminders, so fewer empty chairs</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">The day before each appointment, the patient gets a reminder from the clinic's own number. One tap confirms or asks to reschedule, and the front desk sees the answer straight away.</p>
+<div class="who"><span><b style="background: #9AA0AA"></b>Platform sends reminders</span><span><b style="background: #E59AB7"></b>Patient taps to confirm</span></div>
+</div>
+<div class="ph">
+<span class="tag">Sample</span>
+<div class="wah"><i>NT</i>Neem Tree Dental</div>
+<div class="wab">
+<div class="bi an" style="animation-delay: .3s">Hi Priya, a reminder: your appointment with Dr. Meena is tomorrow, Thursday, at 5:30 pm.<br><br>Reply 1 to confirm or 2 to change the time.<small>6:00 pm</small></div>
+<div class="bo an" style="animation-delay: 2s">1<small>6:12 pm</small></div>
+<div class="bi an" style="animation-delay: 3.2s">Confirmed. See you tomorrow at 5:30 pm. Location: <span style="color: #53BDEB">Open in Maps</span><small>6:12 pm</small></div>
+</div>
+</div>
+</div>
+</section>
+
+</div>
+</div>
+<div data-flow="feedback">
+<div>
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 32px 0"><div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600">Flow</div><div style="font-family: Manrope, sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -1px; margin-top: 6px">Feedback and reviews</div></div>
+<!-- 6 review -->
+<section style="background: #0A0A0C">
+<div class="step" style="flex-direction: row-reverse">
+<div class="tx">
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
+<h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">After the visit: a check-in, then a review</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">A few hours after the visit, the patient gets a friendly check-in. Every patient receives the same review link, whatever they replied, as Google's rules require. Dr. Meena approves a short reply to each review.</p>
+<div class="who"><span><b style="background: #9AA0AA"></b>Platform checks in</span><span><b style="background: #E59AB7"></b>Patient reviews</span><span><b style="background: #7FA6E8"></b>You approve replies</span></div>
+</div>
+<div class="ph">
+<span class="tag">Sample</span>
+<div class="wah"><i>NT</i>Neem Tree Dental</div>
+<div class="wab">
+<div class="bi an" style="animation-delay: .3s">Hi Priya, thank you for visiting today. How was everything?<small>8:10 pm</small></div>
+<div class="bo an" style="animation-delay: 1.6s">Very gentle, my tooth feels much better!<small>8:31 pm</small></div>
+<div class="bi an" style="animation-delay: 2.8s">So glad to hear that. Would you share your experience on Google? It helps other families find us.<span class="btn">Write a review</span><small>8:31 pm</small></div>
+<div class="an" style="animation-delay: 4.2s; align-self: center; margin-top: 4px; background: #fff; color: #202124; border-radius: 12px; padding: 9px 12px; font-size: 12px; font-weight: 600; display: flex; gap: 8px; align-items: center"><span style="color: #FBBC05; letter-spacing: 1px">★★★★★</span>New Google review</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 7 complaint -->
+<section style="background: #0F0F13">
+<div class="step">
+<div class="tx">
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">02</div>
+<h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">If something went wrong, you hear first</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">When a patient replies with a problem, Dr. Meena gets an alert on her phone with their number. She calls them back, and two days later the platform checks in with the patient again.</p>
+<div class="who"><span><b style="background: #9AA0AA"></b>Platform alerts you</span><span><b style="background: #7FA6E8"></b>You call back</span></div>
+</div>
+<div class="ph">
+<span class="tag">Sample</span>
+<div class="wah" style="background: #13224F"><i>AS</i>Alerts for Dr. Meena</div>
+<div class="wab" style="background: #0E1530">
+<div class="bi an" style="animation-delay: .3s; background: #1B2A5C"><b style="color: #E3C77A">Unhappy patient</b><br>Ravi K. replied: "Waited 40 minutes past my time."<br><br>Please call him today: +91 97xxx xxx08<span class="btn" style="color: #E3C77A">Mark as called</span><small>8:45 pm</small></div>
+<div class="bi an" style="animation-delay: 2.4s; background: #1B2A5C">Done. We'll check in with Ravi on Saturday.<small>Next day, 11:20 am</small></div>
+</div>
+</div>
+</div>
+</section>
+
+</div>
+</div>
+<div data-flow="offers">
+<div>
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 32px 0"><div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600">Flow</div><div style="font-family: Manrope, sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -1px; margin-top: 6px">Offers and festivals</div></div>
+<!-- 8 bring back -->
+<section style="background: #0A0A0C">
+<div class="step" style="flex-direction: row-reverse">
+<div class="tx">
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
+<h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Bring patients back, and see who came</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">Six months after a cleaning, the patient gets an offer from the clinic. When they tap the link and book, it shows on the clinic's screen, step by step, so Dr. Meena sees which messages actually bring people in.</p>
+<div class="who"><span><b style="background: #C9A13B"></b>We suggest the offer</span><span><b style="background: #7FA6E8"></b>You approve it</span><span><b style="background: #E59AB7"></b>Patient books</span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: center">
+<div class="ph">
+<span class="tag">Sample</span>
+<div class="wah"><i>NT</i>Neem Tree Dental</div>
+<div class="wab">
+<div class="bi an" style="animation-delay: .3s">Hi Arun, it's been 6 months since your cleaning. Book a visit this month and your check-up is free.<span class="btn">Book a slot</span><small>10:02 am</small></div>
+<div class="bo an" style="animation-delay: 2s">Booked for Saturday 11 am. Thanks!<small>10:16 am</small></div>
+<div class="bi an" style="animation-delay: 3s">See you Saturday, Arun.<small>10:16 am</small></div>
+</div>
+</div>
+<div class="scr" style="width: 250px">
+<div style="padding: 16px 16px 4px; font-weight: 700; font-size: 14px">Arun S. · activity</div>
+<div style="padding: 0 16px 6px; font-size: 11.5px; color: #6B675E">"Six-month check-up" offer</div>
+<div style="padding: 8px 16px 18px; display: flex; flex-direction: column; gap: 10px; font-size: 12.5px">
+<div class="an" style="animation-delay: .6s; display: flex; gap: 10px"><span style="width: 10px; height: 10px; margin-top: 4px; border-radius: 50%; background: #9AA0AA; flex: none"></span><span>Offer sent<br><span style="color: #6B675E">10:02 am</span></span></div>
+<div class="an" style="animation-delay: 1.4s; display: flex; gap: 10px"><span style="width: 10px; height: 10px; margin-top: 4px; border-radius: 50%; background: #3B63D6; flex: none"></span><span>Read<br><span style="color: #6B675E">10:15 am</span></span></div>
+<div class="an" style="animation-delay: 2.2s; display: flex; gap: 10px"><span style="width: 10px; height: 10px; margin-top: 4px; border-radius: 50%; background: #C2417A; flex: none"></span><span>Tapped "Book a slot"<br><span style="color: #6B675E">10:16 am</span></span></div>
+<div class="an" style="animation-delay: 3s; display: flex; gap: 10px"><span style="width: 10px; height: 10px; margin-top: 4px; border-radius: 50%; background: #C9A13B; flex: none"></span><span>Booked Saturday 11 am</span></div>
+<div class="an" style="animation-delay: 3.8s; display: flex; gap: 10px"><span style="width: 10px; height: 10px; margin-top: 4px; border-radius: 50%; background: #1F8A57; flex: none"></span><span><b>Visited</b> · marked by front desk</span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- festival -->
+<section style="background: #0F0F13">
+<div class="step">
+<div class="tx">
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">02</div>
+<h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Festival offers, approved in one tap</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">Before Pongal, we draft an offer and send it to Dr. Meena on WhatsApp. She replies YES, and it goes out from the clinic's number to patients who agreed to hear from the clinic. Nothing goes out without her OK.</p>
+<div class="who"><span><b style="background: #C9A13B"></b>We draft the offer</span><span><b style="background: #7FA6E8"></b>You reply YES</span><span><b style="background: #9AA0AA"></b>Platform sends it</span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: center">
+<div class="ph">
+<span class="tag">Sample</span>
+<div class="wah" style="background: #13224F"><i>AS</i>AS Groups · for approval</div>
+<div class="wab" style="background: #0E1530; min-height: 300px">
+<div class="bi an" style="animation-delay: .3s; background: #1B2A5C">Pongal offer, draft for your OK:<br><br>"Happy Pongal from Neem Tree Dental! This week, bring the family: check-ups for four at the price of three."<br><br>Reply YES to send, or tell us what to change.<small>11:00 am</small></div>
+<div class="bo an" style="animation-delay: 2s">YES<small>11:08 am</small></div>
+<div class="bi an" style="animation-delay: 3s; background: #1B2A5C">Sent to patients who agreed to offers. Results in your next report.<small>11:09 am</small></div>
+</div>
+</div>
+<div class="ph">
+<span class="tag">Sample</span>
+<div class="wah"><i>NT</i>Neem Tree Dental</div>
+<div class="wab" style="min-height: 300px">
+<div class="bi an" style="animation-delay: 4s">Happy Pongal from Neem Tree Dental! This week, bring the family: check-ups for four at the price of three.<span class="btn">Book a family slot</span><small>11:09 am</small></div>
+<div class="bi an" style="animation-delay: 5s; opacity: .7; font-size: 12px">Reply STOP to stop offers.<small>11:09 am</small></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+<div data-flow="refer">
+<div>
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 32px 0"><div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600">Flow</div><div style="font-family: Manrope, sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -1px; margin-top: 6px">Refer and Earn</div></div>
+<!-- 9 refer -->
+<section style="background: #0F0F13">
+<div class="step">
+<div class="tx">
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
+<h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Happy patients bring their friends</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">Regular patients get a personal code to share. A friend taps it, WhatsApp opens with the message already typed, and at the counter the staff check the code on one screen. The patient's reward is noted for their next visit.</p>
+<div class="who"><span><b style="background: #E59AB7"></b>Patient shares</span><span><b style="background: #7FA6E8"></b>Front desk checks the code</span><span><b style="background: #9AA0AA"></b>Platform tracks rewards</span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: center">
+<div class="ph">
+<span class="tag">Sample</span>
+<div class="wah"><i>D</i>Divya (Priya's friend)</div>
+<div class="wab" style="min-height: 250px">
+<div class="bo an" style="animation-delay: .3s">Hi, Priya referred me. Code PRIYA10. I'd like to book a check-up.<small>7:40 pm</small></div>
+<div class="bi an" style="animation-delay: 1.8s">Welcome, Divya! Your code gives you 10% off your first visit.<span class="btn">Book a slot</span><small>7:40 pm</small></div>
+</div>
+</div>
+<div class="scr" style="width: 250px">
+<div style="padding: 16px 16px 4px; font-weight: 700; font-size: 14px">Front desk · check a code</div>
+<div style="margin: 10px 16px; border: 1px solid #D9D2C2; border-radius: 10px; padding: 9px 12px; font-weight: 600; letter-spacing: 1px">PRIYA10</div>
+<div class="an" style="animation-delay: 1s; margin: 0 16px; padding: 10px 12px; border-radius: 10px; background: #DDF1E5; color: #12513A; font-size: 12.5px; line-height: 1.5"><b>Valid · first visit</b><br>Referred by Priya S.<br>10% off for Divya</div>
+<div style="padding: 12px 16px 18px"><span style="display: block; text-align: center; background: #13224F; color: #E3C77A; border-radius: 10px; padding: 10px 0; font-size: 13px; font-weight: 600">Mark as used</span></div>
+</div>
+</div>
+</div>
+</section>
+
+</div>
+</div>
+<div data-flow="report">
+<div>
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 32px 0"><div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600">Flow</div><div style="font-family: Manrope, sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -1px; margin-top: 6px">Monthly report and call</div></div>
+<!-- 10 report -->
+<section style="background: #0A0A0C">
+<div class="step" style="flex-direction: row-reverse">
+<div class="tx">
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
+<h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">On the 1st: the report, then a call</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">Every month Dr. Meena gets a one-page report on WhatsApp. Every number comes from Google, WhatsApp or the clinic's own records. Then we sit down together: what worked, what didn't, and next month's plan.</p>
+<div class="who"><span><b style="background: #C9A13B"></b>We review with you</span><span><b style="background: #9AA0AA"></b>Platform builds the report</span></div>
+</div>
+<div class="ph">
+<span class="tag">Sample</span>
+<div class="wah" style="background: #13224F"><i>AS</i>AS Groups · Monthly report</div>
+<div class="wab" style="background: #0E1530">
+<div class="bi an" style="animation-delay: .3s; background: #1B2A5C; max-width: 100%; width: 100%; box-sizing: border-box">
+<b style="color: #E3C77A">Neem Tree Dental · March</b>
+<div style="display: grid; grid-template-columns: 92px minmax(0,1fr) 30px; gap: 8px; align-items: center; margin-top: 10px; font-size: 12.5px"><span>New reviews</span><span style="height: 7px; border-radius: 5px; background: linear-gradient(90deg,#C9A13B,#E3C77A); transform-origin: left; animation: grow 7s infinite"></span><b>[N]</b></div>
+<div style="display: grid; grid-template-columns: 92px minmax(0,1fr) 30px; gap: 8px; align-items: center; margin-top: 8px; font-size: 12.5px"><span>Came back</span><span style="width: 70%; height: 7px; border-radius: 5px; background: linear-gradient(90deg,#C9A13B,#E3C77A); transform-origin: left; animation: grow 7s .2s infinite"></span><b>[N]</b></div>
+<div style="display: grid; grid-template-columns: 92px minmax(0,1fr) 30px; gap: 8px; align-items: center; margin-top: 8px; font-size: 12.5px"><span>Referrals</span><span style="width: 40%; height: 7px; border-radius: 5px; background: linear-gradient(90deg,#C9A13B,#E3C77A); transform-origin: left; animation: grow 7s .4s infinite"></span><b>[N]</b></div>
+<div style="display: grid; grid-template-columns: 92px minmax(0,1fr) 30px; gap: 8px; align-items: center; margin-top: 8px; font-size: 12.5px"><span>Enquiries</span><span style="width: 85%; height: 7px; border-radius: 5px; background: linear-gradient(90deg,#C9A13B,#E3C77A); transform-origin: left; animation: grow 7s .6s infinite"></span><b>[N]</b></div>
+<small style="text-align: left">Best message: six-month check-up offer</small>
+</div>
+<div class="bi an" style="animation-delay: 2.2s; background: #1B2A5C">Our monthly call: Tuesday, 4 pm. We'll bring two ideas for April.<small>9:00 am</small></div>
+</div>
+</div>
+</div>
+</section>
+
+</div>
+</div>
+</main>
+</div>
+
+<!-- CTA -->
+<section style="background: #0F0F13; border-top: 1px solid rgba(201,161,59,.35)">
+<div style="max-width: 1180px; margin: 0 auto; padding: 100px 32px 70px; text-align: center">
+<h2 style="margin: 0 auto; max-width: 18ch; font-family: Manrope, sans-serif; font-weight: 200; font-size: 52px; line-height: 1.08; letter-spacing: -1.5px">Want this for <em style="font-family: 'Instrument Serif', serif; font-weight: 400; color: #E3C77A; letter-spacing: 0">your business?</em></h2>
+<p style="margin: 18px auto 0; max-width: 56ch; font-size: 17px; line-height: 1.6; color: #A6A6AF">Clinic, salon, shop or restaurant, it starts the same way: a free Google health check, sent to you on WhatsApp.</p>
+<div style="margin-top: 32px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap">
+<a href="https://wa.me/917305579137?text=Hi%2C%20I%27d%20like%20the%20free%20Google%20health%20check" style="display: inline-flex; align-items: center; height: 48px; padding: 0 24px; border-radius: 99px; background: #25D366; color: #06210F; font-weight: 600; font-size: 15px; text-decoration: none">Get my free health check</a>
+<a href="tel:+917305579137" style="display: inline-flex; align-items: center; height: 48px; padding: 0 24px; border-radius: 99px; border: 1px solid rgba(255,255,255,.25); color: #F2EFE8; font-weight: 600; font-size: 15px; text-decoration: none">Call +91 73055 79137</a>
+</div>
+<p style="margin: 64px auto 0; max-width: 72ch; font-size: 13px; line-height: 1.6; color: #8A8A93">This is a sample. Neem Tree Dental, its patients and every number on this page are made up to show how the service works; your results depend on your business. Messages go only to customers who agreed to receive them, and "STOP" ends them at once. Your WhatsApp, Google and social accounts stay in your name.</p>
+</div>
+</section>
+</div>
+<script>
+{
+const FLOWS = [
+ { id: 'start', label: 'Getting started', story: 'Dr. Meena gets the free health check and we set up in week 1.' },
+ { id: 'found', label: 'Get found on Google', story: 'Priya searches for a dentist nearby and finds a complete profile.' },
+ { id: 'enquiries', label: 'Enquiries and instant replies', story: 'She messages at night and gets an answer straight away.' },
+ { id: 'appointments', label: 'Appointments and reminders', story: 'A reminder the day before; she taps 1 to confirm.' },
+ { id: 'feedback', label: 'Feedback and reviews', story: 'After the visit she is asked how it went, then leaves a review.' },
+ { id: 'offers', label: 'Offers and festivals', story: 'Six months later, a check-up offer brings her back.' },
+ { id: 'refer', label: 'Refer and Earn', story: 'She shares her code and her friend Divya books.' },
+ { id: 'report', label: 'Monthly report and call', story: 'The report shows which message brought her back.' }
+];
+// Show only some flows for a client: /digital-marketing/see-it-working?flows=start,found,offers,refer,report
+const want = new URLSearchParams(location.search).get('flows');
+const on = want ? FLOWS.filter(f => want.split(',').includes(f.id)) : FLOWS;
+const onIds = on.map(f => f.id);
+document.querySelectorAll('[data-flow]').forEach(el => { if (el.dataset.flow !== 'all' && !onIds.includes(el.dataset.flow)) el.remove(); });
+const tabsEl = document.getElementById('tabs'), jEl = document.getElementById('journey');
+const btnBase = 'flex: 1 1 220px; display: flex; align-items: center; gap: 12px; text-align: left; cursor: pointer; min-height: 46px; padding: 8px 14px; border-radius: 12px; font: 500 14.5px Inter, sans-serif;';
+function render(tab) {
+  const items = on.map((f, i) => ({ id: f.id, label: f.label, num: String(i + 1) })).concat([{ id: 'all', label: 'All, joined up', num: '\u2211' }]);
+  tabsEl.innerHTML = '';
+  items.forEach(t => {
+    const b = document.createElement('button'); b.type = 'button';
+    const act = t.id === tab;
+    b.style.cssText = btnBase + (act ? 'border: 1px solid #C9A13B; background: #C9A13B; color: #0A0A0C; font-weight: 600;' : 'border: 1px solid rgba(255,255,255,.12); background: transparent; color: #DCD8CF;');
+    if (act) b.setAttribute('aria-current', 'true');
+    const n = document.createElement('span'); n.textContent = t.num; n.style.cssText = 'width: 26px; font-family: Manrope, sans-serif; font-weight: 600;' + (act ? '' : 'color: #C9A13B;');
+    b.append(n, document.createTextNode(t.label));
+    b.addEventListener('click', () => { location.hash = t.id === 'all' ? 'all' : 'flow-' + t.id; });
+    tabsEl.appendChild(b);
+  });
+  document.querySelectorAll('[data-flow]').forEach(el => {
+    const id = el.dataset.flow;
+    el.hidden = !(tab === 'all' || id === tab);
+  });
+}
+on.forEach((f, i) => {
+  const b = document.createElement('button'); b.type = 'button'; b.className = 'jr';
+  b.style.cssText = 'animation-delay: ' + (i * 0.9) + 's; text-align: left; cursor: pointer; background: #15151A; border: 1px solid rgba(255,255,255,.12); border-radius: 16px; padding: 18px 18px 20px; color: #F2EFE8; font-family: Inter, sans-serif; display: flex; flex-direction: column; gap: 6px; min-height: 140px';
+  const a = document.createElement('span'); a.textContent = String(i + 1).padStart(2, '0'); a.style.cssText = 'font-family: Manrope, sans-serif; font-weight: 200; font-size: 34px; line-height: 1; color: #C9A13B';
+  const l = document.createElement('span'); l.textContent = f.label; l.style.cssText = 'font-family: Manrope, sans-serif; font-weight: 600; font-size: 17px';
+  const s = document.createElement('span'); s.textContent = f.story; s.style.cssText = 'font-size: 14px; line-height: 1.5; color: #A6A6AF';
+  b.append(a, l, s);
+  b.addEventListener('click', () => { location.hash = 'flow-' + f.id; });
+  jEl.appendChild(b);
+});
+function fromHash() {
+  const h = location.hash.replace('#', '');
+  const id = h.startsWith('flow-') ? h.slice(5) : 'all';
+  const tab = onIds.includes(id) ? id : 'all';
+  render(tab);
+  if (h) document.getElementById('flows-top').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+window.addEventListener('hashchange', fromHash);
+const h0 = location.hash; render(onIds.includes(h0.replace('#flow-', '')) ? h0.replace('#flow-', '') : 'all');
+if (h0.startsWith('#flow-')) setTimeout(() => document.getElementById('flows-top').scrollIntoView({ block: 'start' }), 300);
+}
+</script>
+</body>
+</html>
