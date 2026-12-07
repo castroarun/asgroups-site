@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SMAARS FoodSSS: how your plan works, step by step — AS Groups</title>
+<meta name="description" content="A step-by-step walkthrough of the AS Groups plan for SMAARS FoodSSS: Google, WhatsApp ordering, website, reviews, reminders, offers, referrals and a monthly report.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0A0A0C">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<style>
+.pback{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 16px 0 11px;margin-right:14px;border-radius:999px;background:#C9A13B;color:#0A0A0C;font:600 13.5px Inter,sans-serif;text-decoration:none;white-space:nowrap;animation:pbPulse 2.6s ease-out infinite;transition:background .25s}
+.pback::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-120%);animation:pbShine 3.2s ease-in-out infinite}
+.pback svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s}
+.pback:hover{background:#E3C77A;color:#0A0A0C}
+.pback:hover svg{transform:translateX(-3px)}
+@keyframes pbPulse{0%{box-shadow:0 0 0 0 rgba(227,199,122,.55),0 0 20px rgba(201,161,59,.35)}70%{box-shadow:0 0 0 12px rgba(227,199,122,0),0 0 26px rgba(201,161,59,.45)}100%{box-shadow:0 0 0 0 rgba(227,199,122,0),0 0 20px rgba(201,161,59,.35)}}
+@keyframes pbShine{0%,55%{transform:translateX(-120%)}85%,100%{transform:translateX(120%)}}
+@media (max-width:899px){.pback{width:36px;padding:0;justify-content:center;margin-right:10px}.pback span{display:none}}
+@media (prefers-reduced-motion:reduce){.pback,.pback::after{animation:none}}
+</style>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@200;300;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+body{margin:0;background:#0A0A0C}
+a{color:#E3C77A}a:hover{color:#fff}
+.ph{width:300px;flex:none;border-radius:38px;background:#0B141A;border:7px solid #26262C;box-shadow:0 30px 70px rgba(0,0,0,.55);overflow:hidden;font-family:Inter,sans-serif;position:relative}
+.wah{display:flex;align-items:center;gap:10px;padding:16px 14px 12px;background:#1F2C34;color:#E9EDEF;font-size:14px;font-weight:600}
+.wah i{width:32px;height:32px;border-radius:50%;background:#C9A13B;display:grid;place-items:center;font-style:normal;color:#0A0A0C;font-size:13px;font-weight:700}
+.wab{padding:14px 12px 20px;display:flex;flex-direction:column;gap:8px;min-height:330px}
+.bi,.bo{max-width:86%;color:#E9EDEF;padding:8px 11px;font-size:13.5px;line-height:1.42;box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.bi{align-self:flex-start;background:#1F2C34;border-radius:12px 12px 12px 4px}.bo{align-self:flex-end;background:#005C4B;border-radius:12px 12px 4px 12px}
+.bi small,.bo small{display:block;font-size:10.5px;opacity:.6;text-align:right;margin-top:3px}
+.btn{display:block;margin-top:8px;text-align:center;border-top:1px solid rgba(255,255,255,.15);padding-top:7px;color:#53BDEB;font-weight:600}
+.an{opacity:0;animation:up 10s infinite}
+@keyframes up{0%{opacity:0;transform:translateY(10px)}5%,92%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(201,161,59,0)}0%,100%{box-shadow:0 0 0 0 rgba(201,161,59,.55)}}
+@keyframes grow{0%,10%{transform:scaleX(.05)}35%,92%{transform:scaleX(1)}100%{transform:scaleX(.05)}}
+.scr{width:340px;flex:none;border-radius:20px;background:#F6F3EC;color:#16130B;font-family:Inter,sans-serif;box-shadow:0 30px 70px rgba(0,0,0,.55);overflow:hidden;position:relative}
+.tag{position:absolute;top:10px;right:10px;z-index:2;font:600 10px Inter,sans-serif;letter-spacing:1.4px;text-transform:uppercase;background:#C9A13B;color:#0A0A0C;padding:3px 8px;border-radius:99px}
+.step{display:flex;flex-wrap:wrap;gap:56px;align-items:center;justify-content:space-between;max-width:1180px;margin:0 auto;padding:96px 32px}
+.tx{flex:1 1 420px;min-width:0;color:#F2EFE8;font-family:Inter,sans-serif}
+.who{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.who span{display:inline-flex;align-items:center;gap:7px;font-size:13px;color:#C9C6BE;border:1px solid rgba(255,255,255,.14);border-radius:99px;padding:5px 12px 5px 9px}.who b{width:9px;height:9px;border-radius:50%;display:inline-block}
+.jr{animation:jr 8s infinite}.jr:hover{border-color:#C9A13B!important;transform:translateY(-3px)}
+@keyframes jr{0%,8%{border-color:rgba(255,255,255,.12)}3%{border-color:#C9A13B;box-shadow:0 0 0 3px rgba(201,161,59,.25)}}
+@media (prefers-reduced-motion:reduce){.an{animation:none;opacity:1}*{animation:none!important}}
+@media (max-width:700px){.step{padding:64px 18px;gap:36px}.ph,.scr{margin:0 auto}}
+</style>
+
+<style>@media (max-width:700px){.flownav{max-width:none!important;padding:28px 18px 8px!important}.flownav>p{display:none}.flownav>div:nth-of-type(2){flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;margin:0 -18px;padding:0 18px 6px}.flownav>div:nth-of-type(2)::-webkit-scrollbar{display:none}.flownav button{flex:0 0 auto!important;white-space:nowrap}}
+.route{list-style:none;margin:34px 0 0;padding:0;position:relative;max-width:880px}
+.route::before{content:"";position:absolute;left:4px;top:26px;bottom:26px;width:1px;background:rgba(255,255,255,.16)}
+.route::after{content:"";position:absolute;left:3px;top:26px;width:3px;height:56px;border-radius:3px;background:linear-gradient(180deg,transparent,#E3C77A,transparent);animation:travel 9s linear infinite}
+@keyframes travel{from{transform:translateY(0)}to{transform:translateY(calc(var(--h,600px) - 56px))}}
+.route li{border-bottom:1px solid rgba(255,255,255,.08)}.route li:first-child{border-top:1px solid rgba(255,255,255,.08)}
+.route button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:10px 34px minmax(0,1fr) auto;column-gap:18px;align-items:start;padding:20px 4px 20px 0}
+.route .d{width:9px;height:9px;margin-top:8px;border-radius:50%;background:#0A0A0C;border:1.5px solid #C9A13B;transition:background .25s}
+.route .n{font:600 14px Manrope,sans-serif;color:#C9A13B;margin-top:4px}
+.route .t{font:600 19px Manrope,sans-serif;color:#F2EFE8;display:block;transition:color .25s}
+.route .s{font:400 15px/1.55 Inter,sans-serif;color:#A6A6AF;display:block;margin-top:4px}
+.route .o{font:500 13.5px Inter,sans-serif;color:#7E7E88;margin-top:5px;white-space:nowrap;transition:color .25s,transform .25s}
+.route button:hover .t,.route button:focus-visible .t{color:#E3C77A}.route button:hover .d{background:#C9A13B}.route button:hover .o{color:#E3C77A;transform:translateX(3px)}
+.route button:focus-visible{outline:2px solid #E3C77A;outline-offset:4px;border-radius:6px}
+@media (max-width:700px){.route .o{display:none}.route button{grid-template-columns:10px 28px minmax(0,1fr);column-gap:12px}}
+.fl{all:unset;box-sizing:border-box;cursor:pointer;flex:1 1 100%;display:flex;align-items:baseline;gap:12px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.08);font:500 14.5px/1.35 Inter,sans-serif;color:#B9B6AE;transition:color .2s}
+.fl .fn{width:22px;flex:none;font:600 12.5px Manrope,sans-serif;color:#7E7E88}
+.fl:hover{color:#F2EFE8}.fl.on{color:#E3C77A;font-weight:600}.fl.on .fn{color:#E3C77A}
+.fl:focus-visible{outline:2px solid #E3C77A;outline-offset:3px;border-radius:4px}
+@media (max-width:700px){.fl{flex:0 0 auto;border:1px solid rgba(255,255,255,.12);border-radius:99px;padding:8px 14px;white-space:nowrap}.fl.on{border-color:#C9A13B}}
+.dbsec{max-width:1180px;margin:0 auto;padding:28px 32px 96px;display:flex;flex-direction:column;gap:32px}
+.dblead{margin:0;max-width:66ch;font-size:17px;line-height:1.6;color:#A6A6AF}
+.dbwin{margin:0;border-radius:16px;overflow:hidden;background:#F7F5F0;color:#16130B;font-family:Inter,sans-serif;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.dbbar{display:flex;align-items:center;gap:7px;padding:10px 14px;background:#E9E5DA;font-size:12.5px;color:#55514A}
+.dbbar i{width:10px;height:10px;border-radius:50%;background:#CFC9BB}.dbbar span{margin-left:10px;font-weight:600}.dbbar em{margin-left:auto;font-style:normal;font-size:10.5px;font-weight:600;letter-spacing:1.3px;text-transform:uppercase;background:#C9A13B;color:#0A0A0C;padding:3px 8px;border-radius:99px}
+.dbapp{display:flex;flex-wrap:wrap}
+.dbside{flex:0 0 190px;display:flex;flex-direction:column;gap:2px;padding:18px 12px;background:#13224F;color:#C9D0E4;font-size:14px}
+.dbside b{color:#fff;font:600 14px Manrope,sans-serif;padding:0 10px 14px}.dbside span{padding:8px 10px;border-radius:8px;display:flex;justify-content:space-between}.dbside .on{background:rgba(227,199,122,.16);color:#E3C77A;font-weight:600}.dbside u{text-decoration:none;background:#C9A13B;color:#0A0A0C;font-size:11px;font-weight:700;border-radius:99px;padding:1px 7px}
+.dbmain{flex:999 1 420px;min-width:0;padding:22px;display:flex;flex-direction:column;gap:16px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.kpis>div{background:#fff;border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.kpis small{font-size:12.5px;color:#6B675E}.kpis strong{font:600 30px Manrope,sans-serif;letter-spacing:-.5px}.kpis strong em{font-style:normal;color:#C9A13B;font-size:22px}.kpis span{font-size:12px;color:#6B675E}.kpis .up{color:#1F7A4E}
+.dbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.dbcard{background:#fff;border-radius:12px;padding:16px 18px}
+.dbcard h4,.ohead h4{margin:0 0 12px;font:600 15px Manrope,sans-serif}
+.todo{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.todo li{display:grid;grid-template-columns:10px minmax(0,1fr);column-gap:10px;padding:9px 0;border-top:1px solid #EEEAE0;font-size:14px;font-weight:600}
+.todo li span{grid-column:2;font-weight:400;font-size:12.5px;color:#6B675E}
+.todo b{width:8px;height:8px;border-radius:50%;margin-top:6px}.todo .r{background:#C2417A}.todo .g{background:#C9A13B}.todo .b{background:#3B63D6}
+.bars,.funnel{display:flex;flex-direction:column;gap:10px}
+.bars>div,.funnel>div{display:grid;grid-template-columns:120px minmax(0,1fr) 40px;gap:10px;align-items:center;font-size:13px}
+.funnel>div{grid-template-columns:150px minmax(0,1fr) 44px}
+.bars b,.funnel b{text-align:right;font-variant-numeric:tabular-nums}
+.bars i,.funnel i{display:block;height:9px;border-radius:5px;background:#E9E5DA;position:relative;overflow:hidden}
+.bars i::after,.funnel i::after{content:"";position:absolute;inset:0;width:calc(var(--w)*100%);background:linear-gradient(90deg,#13224F,#3B63D6);border-radius:5px;transform-origin:left;transform:scaleX(0);transition:transform 1.2s cubic-bezier(.16,1,.3,1)}
+.funnel i::after{background:linear-gradient(90deg,#B88E2C,#E3C77A)}
+.dbwin.vis i::after{transform:scaleX(1)}
+.foot{margin:12px 0 0;font-size:12.5px;color:#6B675E}
+.ohead{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}.ohead p{margin:-6px 0 0;font-size:13px;color:#6B675E}
+.pill{font-size:12px;font-weight:600;background:#DDF1E5;color:#12513A;border-radius:99px;padding:4px 10px;white-space:nowrap}
+.otab{width:100%;border-collapse:collapse;font-size:13.5px;background:#fff;border-radius:12px;overflow:hidden}
+.otab th,.otab td{padding:10px 14px;text-align:right;border-bottom:1px solid #EEEAE0;font-variant-numeric:tabular-nums}.otab th:first-child,.otab td:first-child{text-align:left}
+.otab th{font-size:12px;color:#6B675E;font-weight:600}
+@media (max-width:700px){.dbsec{padding:20px 18px 64px}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpis strong{font-size:24px}.dbside{flex-basis:100%;flex-direction:row;overflow-x:auto;padding:10px}.dbside b{display:none}.dbside span{white-space:nowrap}.bars>div,.funnel>div{grid-template-columns:96px minmax(0,1fr) 36px}.otab{font-size:12.5px}.otab th,.otab td{padding:8px 8px}}
+@media (prefers-reduced-motion:reduce){.bars i::after,.funnel i::after{transform:scaleX(1);transition:none}}
+</style>
+
+</head>
+<body>
+
+<div style="background: #0A0A0C; color: #F2EFE8; font-family: Inter, sans-serif; min-height: 100vh">
+
+<header style="position: sticky; top: 0; z-index: 10; background: rgba(10,10,12,.88); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255,255,255,.1)">
+<div style="max-width: 1180px; margin: 0 auto; padding: 12px 24px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap">
+<a href="/" style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 17px; color: #F2EFE8; text-decoration: none">AS Groups <span style="font-family: Inter, sans-serif; font-weight: 500; font-size: 13px; color: #E3C77A; padding-left: 10px; border-left: 1px solid rgba(255,255,255,.25)">Digital Marketing</span></a>
+<a href="https://wa.me/917305579137?text=Hi%2C%20I%20have%20a%20question%20about%20the%20SMAARS%20FoodSSS%20plan" style="margin-left: auto; display: inline-flex; align-items: center; height: 40px; padding: 0 18px; border-radius: 99px; background: #25D366; color: #06210F; font-weight: 600; font-size: 14px; text-decoration: none">Ask us on WhatsApp</a>
+</div>
+</header>
+
+<section style="max-width: 1180px; margin: 0 auto; padding: 110px 32px 70px">
+<p style="display: inline-block; margin: 0 0 22px; font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #0A0A0C; background: #E3C77A; padding: 5px 12px; border-radius: 99px">Prepared for SMAARS FoodSSS · sample screens</p>
+<h1 style="margin: 0; max-width: 16ch; font-family: Manrope, sans-serif; font-weight: 200; font-size: 68px; line-height: 1.04; letter-spacing: -2.5px">How your plan works, <em style="font-family: 'Instrument Serif', serif; font-weight: 400; color: #E3C77A; letter-spacing: 0">step by step.</em></h1>
+<p style="margin: 24px 0 0; max-width: 62ch; font-size: 18px; line-height: 1.6; color: #A6A6AF">We follow one sample customer, Priya from Padur, from finding you on Google to ordering again and bringing a friend. At each step you see what we do, what you do, and the exact message or screen. Pick a step on the left, or open All to see how they join up.</p>
+<div style="margin-top: 40px; display: flex; flex-wrap: wrap; gap: 16px; align-items: stretch">
+<div style="flex: 1 1 320px; background: #15151A; border: 1px solid rgba(255,255,255,.1); border-radius: 18px; padding: 22px 24px">
+<div style="font-size: 12px; letter-spacing: 1.6px; text-transform: uppercase; color: #E3C77A; font-weight: 600">Your goal</div>
+<div style="font-family: Manrope, sans-serif; font-weight: 600; font-size: 22px; margin-top: 8px">Beyond Kelambakkam, across Chennai</div>
+<div style="color: #A6A6AF; font-size: 15px; margin-top: 6px; line-height: 1.55">Home-made malts, rice mixes, podis, flours and premixes. Customers love the taste; now more people need to find you, order easily and order again.</div>
+</div>
+<div style="flex: 1 1 320px; display: flex; flex-wrap: wrap; gap: 8px; align-content: center">
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: #C9C6BE; border: 1px solid rgba(255,255,255,.14); border-radius: 99px; padding: 7px 14px 7px 11px"><b style="width: 10px; height: 10px; border-radius: 50%; background: #C9A13B; display: inline-block"></b>We (AS Groups)</span>
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: #C9C6BE; border: 1px solid rgba(255,255,255,.14); border-radius: 99px; padding: 7px 14px 7px 11px"><b style="width: 10px; height: 10px; border-radius: 50%; background: #9AA0AA; display: inline-block"></b>Our platform, automatically</span>
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: #C9C6BE; border: 1px solid rgba(255,255,255,.14); border-radius: 99px; padding: 7px 14px 7px 11px"><b style="width: 10px; height: 10px; border-radius: 50%; background: #7FA6E8; display: inline-block"></b>You</span>
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: #C9C6BE; border: 1px solid rgba(255,255,255,.14); border-radius: 99px; padding: 7px 14px 7px 11px"><b style="width: 10px; height: 10px; border-radius: 50%; background: #E59AB7; display: inline-block"></b>Your customer</span>
+</div>
+</div>
+</section>
+
+<div id="flows-top" style="scroll-margin-top: 70px; max-width: 1440px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: flex-start; border-top: 1px solid rgba(255,255,255,.08)">
+<nav class="flownav" aria-label="Flows" style="flex: 1 1 240px; max-width: 300px; box-sizing: border-box; padding: 40px 0 24px 32px">
+<div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600; margin-bottom: 12px">Steps</div>
+<div style="display: flex; flex-wrap: wrap; gap: 0 6px; border-top: 1px solid rgba(255,255,255,.08)">
+<div id="tabs" style="display: contents"></div>
+</div>
+<p style="margin: 18px 0 0; font-size: 13px; line-height: 1.55; color: #8A8A93">Launch and Grow cover steps 1 to 10. Instagram and Facebook come later, when you are ready.</p>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0">
+<div data-flow="all">
+<section style="max-width: 1180px; margin: 0 auto; padding: 56px 32px 24px">
+<div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600">All steps together</div>
+<h2 style="margin: 8px 0 10px; font-family: Manrope, sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -1px">One customer, one record, <em style="font-family: 'Instrument Serif', serif; font-weight: 400; color: #E3C77A; letter-spacing: 0">every step joined up.</em></h2>
+<p style="margin: 0; max-width: 64ch; font-size: 17px; line-height: 1.6; color: #A6A6AF">Follow Priya through the steps. Each one feeds the same customer record, so your report can show where she found you, what brought her back and who she referred. Tap a step to open it.</p>
+<ol id="journey" class="route"></ol>
+</section>
+</div>
+<div data-flow="start">
+<div>
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 32px 0"><div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600">Flow</div><div style="font-family: Manrope, sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -1px; margin-top: 6px">Launch</div></div>
+<section style="background: #0F0F13">
+<div class="step">
+<div class="tx">
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
+<h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Where you are today</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">We checked your Google listing on 7 December. Customers rate you 4.8 stars and praise the taste and variety. But few people can find you, prices are hidden, and every poster looks different.</p>
+<div class="who"><span><b style="background: #C9A13B"></b>We check</span><span><b style="background: #7FA6E8"></b>You read one page</span></div>
+</div>
+<div class="scr">
+<span class="tag">Sample</span>
+<div style="padding: 20px 20px 4px; font-weight: 700; font-size: 15px">Google health check</div>
+<div style="padding: 0 20px; font-size: 12.5px; color: #6B675E">SMAARS FoodSSS · checked 7 Dec 2026</div>
+<div style="padding: 14px 20px 22px; display: flex; flex-direction: column; gap: 10px; font-size: 13px">
+<div style="display: grid; grid-template-columns: 110px minmax(0,1fr) 44px; gap: 10px; align-items: center"><span>Rating</span><span style="height: 8px; border-radius: 6px; background: #E2DCCD; position: relative; overflow: hidden"><i style="position: absolute; inset: 0 4% 0 0; background: #1F8A57; border-radius: 6px"></i></span><b>4.8★</b></div>
+<div style="display: grid; grid-template-columns: 110px minmax(0,1fr) 44px; gap: 10px; align-items: center"><span>Reviews</span><span style="height: 8px; border-radius: 6px; background: #E2DCCD; position: relative; overflow: hidden"><i style="position: absolute; inset: 0 92% 0 0; background: #C2417A; border-radius: 6px"></i></span><b>4</b></div>
+<div style="border-top: 1px solid #E2DCCD; padding-top: 12px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; gap: 8px"><span style="color: #C2417A; font-weight: 700">✕</span>Listed as "Caterer", not a health food maker</div>
+<div style="display: flex; gap: 8px"><span style="color: #C2417A; font-weight: 700">✕</span>No prices, no website, no WhatsApp catalogue</div>
+<div style="display: flex; gap: 8px"><span style="color: #C2417A; font-weight: 700">✕</span>7 posters, 7 different looks</div>
+<div style="display: flex; gap: 8px"><span style="color: #1F8A57; font-weight: 700">✓</span>Customers love the taste and variety</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background: #0A0A0C">
+<div class="step" style="flex-direction: row-reverse">
+<div class="tx">
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">02</div>
+<h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">The first 30 days: we set everything up</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">You send your price list, product photos and pack sizes. We set up Google, the WhatsApp catalogue, the brand kit and the website, and connect your WhatsApp to our platform. You approve everything once. All accounts stay in your name.</p>
+<div class="who"><span><b style="background: #C9A13B"></b>We set up and write</span><span><b style="background: #7FA6E8"></b>You send details, approve once</span></div>
+</div>
+<div class="scr">
+<span class="tag">Sample</span>
+<div style="padding: 20px 20px 4px; font-weight: 700; font-size: 15px">Launch checklist</div>
+<div style="padding: 0 20px; font-size: 12.5px; color: #6B675E">SMAARS FoodSSS · first 30 days</div>
+<div style="padding: 14px 20px 22px; display: flex; flex-direction: column; gap: 10px; font-size: 13px">
+<div class="an" style="animation-delay: 0.2s; display: flex; gap: 10px; align-items: center"><span style="width: 22px; height: 22px; border-radius: 50%; background: #13224F; color: #E3C77A; display: grid; place-items: center; font-size: 12px; flex: none">✓</span>Google listing: right category, photos, WhatsApp chat button</div>
+<div class="an" style="animation-delay: 0.8s; display: flex; gap: 10px; align-items: center"><span style="width: 22px; height: 22px; border-radius: 50%; background: #13224F; color: #E3C77A; display: grid; place-items: center; font-size: 12px; flex: none">✓</span>WhatsApp catalogue with your products and prices</div>
+<div class="an" style="animation-delay: 1.4s; display: flex; gap: 10px; align-items: center"><span style="width: 22px; height: 22px; border-radius: 50%; background: #13224F; color: #E3C77A; display: grid; place-items: center; font-size: 12px; flex: none">✓</span>Your WhatsApp connected to our platform</div>
+<div class="an" style="animation-delay: 2.0s; display: flex; gap: 10px; align-items: center"><span style="width: 22px; height: 22px; border-radius: 50%; background: #13224F; color: #E3C77A; display: grid; place-items: center; font-size: 12px; flex: none">✓</span>Brand kit and your posters redone</div>
+<div class="an" style="animation-delay: 2.6s; display: flex; gap: 10px; align-items: center"><span style="width: 22px; height: 22px; border-radius: 50%; background: #13224F; color: #E3C77A; display: grid; place-items: center; font-size: 12px; flex: none">✓</span>Website with menu, ordering and payment</div>
+<div class="an" style="animation-delay: 3.2s; display: flex; gap: 10px; align-items: center"><span style="width: 22px; height: 22px; border-radius: 50%; background: #13224F; color: #E3C77A; display: grid; place-items: center; font-size: 12px; flex: none">✓</span>Existing customers added, with their consent</div>
+</div>
+</div>
+</div>
+</section>
+
+</div>
+</div>
+<div data-flow="found">
+<div>
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 32px 0"><div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600">Flow</div><div style="font-family: Manrope, sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -1px; margin-top: 6px">Get found on Google</div></div>
+<section style="background: #0F0F13">
+<div class="step">
+<div class="tx">
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
+<h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Found by people searching nearby</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">We fix your listing and post every week, scheduled a month ahead. Someone searching "health mix near me" sees a complete, active listing with your products and a WhatsApp button. Each post is written by us and approved by you.</p>
+<div class="who"><span><b style="background: #C9A13B"></b>We fix and post weekly</span><span><b style="background: #E59AB7"></b>Customer searches</span></div>
+</div>
+<div class="ph">
+<span class="tag">Sample</span>
+<div style="background: #fff; color: #202124; min-height: 470px">
+<div style="height: 110px; background: linear-gradient(135deg,#e6efd8,#f3e2c4); position: relative"><span style="position: absolute; left: 50%; top: 52%; width: 18px; height: 18px; margin: -9px; border-radius: 50%; background: #EA4335; border: 3px solid #fff; animation: pulse 2s infinite"></span></div>
+<div style="padding: 14px 16px">
+<div style="font-size: 18px; font-weight: 600">SMAARS FoodSSS</div>
+<div style="font-size: 12.5px; color: #5f6368; margin-top: 3px">4.8 ★ · Health food · Kelambakkam</div>
+<div style="display: flex; gap: 8px; margin-top: 12px"><span style="flex: 1; text-align: center; font-size: 12px; font-weight: 600; color: #1a73e8; border: 1px solid #dadce0; border-radius: 99px; padding: 7px 0">Call</span><span style="flex: 1; text-align: center; font-size: 12px; font-weight: 600; color: #1a73e8; border: 1px solid #dadce0; border-radius: 99px; padding: 7px 0">Directions</span><span style="flex: 1; text-align: center; font-size: 12px; font-weight: 600; color: #fff; background: #1F8A57; border-radius: 99px; padding: 7px 0">WhatsApp</span></div>
+<div class="an" style="animation-delay: .6s; margin-top: 14px; border: 1px solid #dadce0; border-radius: 12px; padding: 10px 12px"><div style="font-size: 11px; color: #5f6368">Update · this week</div><div style="font-size: 13px; margin-top: 4px; line-height: 1.4">Fresh batch of ABC malt is ready. Apple, beetroot, carrot, dates, nuts and millets. Mix 2 spoons in warm milk.</div><div style="font-size: 12px; color: #1a73e8; font-weight: 600; margin-top: 6px">Order online</div></div>
+<div style="display: flex; gap: 6px; margin-top: 12px"><span style="flex: 1; height: 56px; border-radius: 8px; background: #efe3cf"></span><span style="flex: 1; height: 56px; border-radius: 8px; background: #e3ead6"></span><span style="flex: 1; height: 56px; border-radius: 8px; background: #f0dcdc"></span></div><div style="font-size: 11px; color: #5f6368; margin-top: 6px">[Your product photos]</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+</div>
+</div>
+<div data-flow="order">
+<div>
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 32px 0"><div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600">Flow</div><div style="font-family: Manrope, sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -1px; margin-top: 6px">Order on WhatsApp</div></div>
+<section style="background: #0A0A0C">
+<div class="step" style="flex-direction: row-reverse">
+<div class="tx">
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
+<h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">From a Google post to a paid order</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">The customer taps the post, and WhatsApp opens with a message already typed that tells us where they came from. They pick from your catalogue and pay by UPI link. You pack the order; the customer and the source are saved without anyone typing.</p>
+<div class="who"><span><b style="background: #E59AB7"></b>Customer orders</span><span><b style="background: #7FA6E8"></b>You confirm and pack</span><span><b style="background: #9AA0AA"></b>Platform saves the source</span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: center">
+<div class="ph">
+<span class="tag">Sample</span>
+<div class="wah"><i>SF</i>SMAARS FoodSSS</div>
+<div class="wab" style="min-height: 360px">
+<div class="bo an" style="animation-delay: 0.3s">Hi, I saw you on Google (Ref: G-POST)<small>10:12 am</small></div>
+<div class="bi an" style="animation-delay: 1.3s">Welcome! Here is our catalogue with prices. Pick what you like and send the cart.<span class="btn">View catalogue</span><small>10:12 am</small></div>
+<div class="bo an" style="animation-delay: 2.4s">Cart: 1 × ABC malt [500 g]<br>1 × Perandai podi [250 g]<small>10:15 am</small></div>
+<div class="bi an" style="animation-delay: 3.4s">Thank you! Total ₹[total]. Delivery to Padur on [Thursday].<span class="btn">Pay by UPI</span><small>10:18 am</small></div>
+</div>
+</div>
+<div class="scr" style="width: 230px">
+<span class="tag">Sample</span>
+<div style="padding: 20px 20px 4px; font-weight: 700; font-size: 15px">New customer</div>
+<div style="padding: 0 20px; font-size: 12.5px; color: #6B675E">Saved automatically</div>
+<div style="padding: 14px 20px 22px; display: flex; flex-direction: column; gap: 10px; font-size: 13px">
+<div>Priya S. · +91 98xxx xxx21</div>
+<div style="display: flex; flex-wrap: wrap; gap: 5px"><span style="background: #13224F; color: #E3C77A; padding: 3px 8px; border-radius: 99px">From Google post</span><span style="background: #E2DCCD; padding: 3px 8px; border-radius: 99px">Padur</span><span style="background: #F4D6E2; padding: 3px 8px; border-radius: 99px">ABC malt</span></div>
+<div style="color: #6B675E">Paid ₹[total] · deliver [Thursday]</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background: #0F0F13">
+<div class="step">
+<div class="tx">
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">02</div>
+<h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Asking permission once</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">After the first order, the customer is asked if they want reminders and offers. Only those who reply YES ever get them, and STOP ends them at once.</p>
+<div class="who"><span><b style="background: #9AA0AA"></b>Platform asks</span><span><b style="background: #E59AB7"></b>Customer replies YES</span></div>
+</div>
+<div class="ph">
+<span class="tag">Sample</span>
+<div class="wah"><i>SF</i>SMAARS FoodSSS</div>
+<div class="wab" style="min-height: 300px">
+<div class="bi an" style="animation-delay: 0.3s">Payment received. Thank you, Priya!<br><br>Can we send you reorder reminders and festival offers on WhatsApp? Reply YES. You can reply STOP anytime.<small>10:21 am</small></div>
+<div class="bo an" style="animation-delay: 1.8s">YES<small>10:24 am</small></div>
+<div class="bi an" style="animation-delay: 2.8s">Done. You will hear from us only about SMAARS FoodSSS.<small>10:24 am</small></div>
+</div>
+</div>
+</div>
+</section>
+
+</div>
+</div>
+<div data-flow="website">
+<div>
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 32px 0"><div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600">Flow</div><div style="font-family: Manrope, sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -1px; margin-top: 6px">Your website</div></div>
+<section style="background: #0F0F13">
+<div class="step">
+<div class="tx">
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
+<h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Customers anywhere in Chennai order online</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">Your website shows the full menu with photos and prices. Customers outside your delivery area pay online, and you send the dry range by a courier you book. Every website order is tagged, so you know it came from the site.</p>
+<div class="who"><span><b style="background: #C9A13B"></b>We build and look after it</span><span><b style="background: #E59AB7"></b>Customer orders and pays</span><span><b style="background: #7FA6E8"></b>You pack and book the courier</span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: center">
+<div class="ph">
+<span class="tag">Sample</span>
+<div style="background: #FBF7EE; color: #2A2418; min-height: 470px; font-family: Inter, sans-serif">
+<div style="padding: 14px 16px; border-bottom: 1px solid #E8DFCC; font-weight: 700; font-size: 15px">SMAARS FoodSSS <span style="font-weight: 400; font-size: 11px; color: #7A715E; display: block">Home-made in Kelambakkam</span></div>
+<div style="padding: 12px 14px; display: flex; flex-direction: column; gap: 10px">
+<div class="an" style="animation-delay: 0.3s; display: flex; gap: 10px; align-items: center; background: #fff; border: 1px solid #E8DFCC; border-radius: 12px; padding: 8px"><span style="width: 48px; height: 48px; border-radius: 8px; background: #e9c9b8; flex: none"></span><span style="flex: 1; font-size: 13px"><b>ABC malt</b><br><span style="color: #7A715E">[500 g] · ₹[price]</span></span><span style="font-size: 12px; font-weight: 600; color: #fff; background: #2F5D2B; border-radius: 99px; padding: 6px 10px">Add</span></div><div class="an" style="animation-delay: 0.9s; display: flex; gap: 10px; align-items: center; background: #fff; border: 1px solid #E8DFCC; border-radius: 12px; padding: 8px"><span style="width: 48px; height: 48px; border-radius: 8px; background: #d9e6cf; flex: none"></span><span style="flex: 1; font-size: 13px"><b>Moringa rice mix</b><br><span style="color: #7A715E">[250 g] · ₹[price]</span></span><span style="font-size: 12px; font-weight: 600; color: #fff; background: #2F5D2B; border-radius: 99px; padding: 6px 10px">Add</span></div><div class="an" style="animation-delay: 1.5s; display: flex; gap: 10px; align-items: center; background: #fff; border: 1px solid #E8DFCC; border-radius: 12px; padding: 8px"><span style="width: 48px; height: 48px; border-radius: 8px; background: #e8dcc0; flex: none"></span><span style="flex: 1; font-size: 13px"><b>Perandai podi</b><br><span style="color: #7A715E">[250 g] · ₹[price]</span></span><span style="font-size: 12px; font-weight: 600; color: #fff; background: #2F5D2B; border-radius: 99px; padding: 6px 10px">Add</span></div><div class="an" style="animation-delay: 2.4s; margin-top: 4px; text-align: center; background: #2F5D2B; color: #fff; border-radius: 12px; padding: 11px; font-size: 13.5px; font-weight: 600">Checkout · pay online</div>
+<div class="an" style="animation-delay: 3.2s; font-size: 11.5px; color: #7A715E; text-align: center">Malts, rice mixes, podis and flours sent across Chennai by courier</div>
+</div>
+</div>
+</div>
+<div class="scr" style="width: 230px">
+<span class="tag">Sample</span>
+<div style="padding: 20px 20px 4px; font-weight: 700; font-size: 15px">Website order</div>
+<div style="padding: 0 20px; font-size: 12.5px; color: #6B675E">Tagged: from website</div>
+<div style="padding: 14px 20px 22px; display: flex; flex-direction: column; gap: 10px; font-size: 13px">
+<div>Karthik R. · Velachery</div>
+<div style="display: flex; flex-wrap: wrap; gap: 5px"><span style="background: #13224F; color: #E3C77A; padding: 3px 8px; border-radius: 99px">Website</span><span style="background: #E2DCCD; padding: 3px 8px; border-radius: 99px">Courier</span><span style="background: #F4D6E2; padding: 3px 8px; border-radius: 99px">Paid online</span></div>
+<div style="color: #6B675E">You pack it and book the courier</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+</div>
+</div>
+<div data-flow="reviews">
+<div>
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 32px 0"><div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600">Flow</div><div style="font-family: Manrope, sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -1px; margin-top: 6px">Reviews</div></div>
+<section style="background: #0A0A0C">
+<div class="step" style="flex-direction: row-reverse">
+<div class="tx">
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
+<h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">After delivery: a check-in, then a review</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">Two days after delivery the customer gets a friendly check-in. Everyone receives the same review link, whatever they replied, as Google's rules require. If someone is unhappy, you get an alert to call them. You approve a short reply to each review.</p>
+<div class="who"><span><b style="background: #9AA0AA"></b>Platform checks in</span><span><b style="background: #E59AB7"></b>Customer reviews</span><span><b style="background: #7FA6E8"></b>You approve replies</span></div>
+</div>
+<div class="ph">
+<span class="tag">Sample</span>
+<div class="wah"><i>SF</i>SMAARS FoodSSS</div>
+<div class="wab">
+<div class="bi an" style="animation-delay: 0.3s">Hi Priya, hope you liked the ABC malt. How was it?<small>6:30 pm</small></div>
+<div class="bo an" style="animation-delay: 1.6s">My kids loved it! Will order again.<small>6:52 pm</small></div>
+<div class="bi an" style="animation-delay: 2.8s">So happy to hear that! Would you share a few words on Google? It helps other families find us.<span class="btn">Write a review</span><small>6:52 pm</small></div>
+<div class="an" style="animation-delay: 4.2s; align-self: center; margin-top: 4px; background: #fff; color: #202124; border-radius: 12px; padding: 9px 12px; font-size: 12px; font-weight: 600; display: flex; gap: 8px; align-items: center"><span style="color: #FBBC05; letter-spacing: 1px">★★★★★</span>New Google review</div>
+</div>
+</div>
+</div>
+</section>
+
+</div>
+</div>
+<div data-flow="bringback">
+<div>
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 32px 0"><div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600">Flow</div><div style="font-family: Manrope, sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -1px; margin-top: 6px">Bring them back</div></div>
+<section style="background: #0F0F13">
+<div class="step">
+<div class="tx">
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
+<h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Reminders before they run out</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">When a pack is likely to run low, the customer gets a reminder from your own number. Birthday wishes and a "we miss you" note go out too. Each reorder is matched to the message that brought it.</p>
+<div class="who"><span><b style="background: #9AA0AA"></b>Platform sends reminders</span><span><b style="background: #E59AB7"></b>Customer reorders</span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: center">
+<div class="ph">
+<span class="tag">Sample</span>
+<div class="wah"><i>SF</i>SMAARS FoodSSS</div>
+<div class="wab">
+<div class="bi an" style="animation-delay: 0.3s">Hi Priya, your ABC malt from 3 weeks ago is probably running low. Shall we send another pack on [Thursday]?<span class="btn">Reorder</span><small>9:30 am</small></div>
+<div class="bo an" style="animation-delay: 1.8s">Yes please, same as last time<small>9:41 am</small></div>
+<div class="bi an" style="animation-delay: 2.8s">Done! ₹[total], pay here. Delivery Thursday.<span class="btn">Pay by UPI</span><small>9:42 am</small></div>
+</div>
+</div>
+<div class="scr" style="width: 250px">
+<span class="tag">Sample</span>
+<div style="padding: 20px 20px 4px; font-weight: 700; font-size: 15px">Priya S. · activity</div>
+<div style="padding: 0 20px; font-size: 12.5px; color: #6B675E">Reorder reminder</div>
+<div style="padding: 14px 20px 22px; display: flex; flex-direction: column; gap: 10px; font-size: 13px">
+<div class="an" style="animation-delay: 0.6s; display: flex; gap: 10px; align-items: center"><span style="width: 22px; height: 22px; border-radius: 50%; background: #13224F; color: #E3C77A; display: grid; place-items: center; font-size: 12px; flex: none">•</span>Reminder sent · 9:30 am</div>
+<div class="an" style="animation-delay: 1.2s; display: flex; gap: 10px; align-items: center"><span style="width: 22px; height: 22px; border-radius: 50%; background: #13224F; color: #E3C77A; display: grid; place-items: center; font-size: 12px; flex: none">•</span>Read · 9:38 am</div>
+<div class="an" style="animation-delay: 1.8s; display: flex; gap: 10px; align-items: center"><span style="width: 22px; height: 22px; border-radius: 50%; background: #13224F; color: #E3C77A; display: grid; place-items: center; font-size: 12px; flex: none">•</span>Tapped "Reorder" · 9:41 am</div>
+<div class="an" style="animation-delay: 2.6s; display: flex; gap: 10px; align-items: center"><span style="width: 22px; height: 22px; border-radius: 50%; background: #13224F; color: #E3C77A; display: grid; place-items: center; font-size: 12px; flex: none">✓</span><b>Paid</b> · second order</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+</div>
+</div>
+<div data-flow="festivals">
+<div>
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 32px 0"><div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600">Flow</div><div style="font-family: Manrope, sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -1px; margin-top: 6px">Festival offers</div></div>
+<section style="background: #0A0A0C">
+<div class="step" style="flex-direction: row-reverse">
+<div class="tx">
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
+<h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">3 to 4 festival offers a year, approved in one tap</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">Before Pongal or Diwali, we draft an offer and send it to you on WhatsApp. You reply YES, and it goes out only to customers who agreed to offers. Nothing goes out without your OK.</p>
+<div class="who"><span><b style="background: #C9A13B"></b>We draft</span><span><b style="background: #7FA6E8"></b>You reply YES</span><span><b style="background: #9AA0AA"></b>Platform sends</span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: center">
+<div class="ph">
+<span class="tag">Sample</span>
+<div class="wah" style="background: #13224F"><i>AS</i>AS Groups · for approval</div>
+<div class="wab" style="background: #0E1530; min-height: 300px">
+<div class="bi an" style="animation-delay: 0.3s; background: #1B2A5C">Pongal offer, draft for your OK:<br><br>"Pongal combo from SMAARS FoodSSS: moringa rice mix + perandai podi for ₹[price], till [20 Jan]."<br><br>Reply YES to send, or tell us what to change.<small>11:00 am</small></div>
+<div class="bo an" style="animation-delay: 2s">YES<small>11:08 am</small></div>
+<div class="bi an" style="animation-delay: 3s; background: #1B2A5C">Sent to customers who said YES to offers. Results in your next report.<small>11:09 am</small></div>
+</div>
+</div>
+<div class="ph">
+<span class="tag">Sample</span>
+<div class="wah"><i>SF</i>SMAARS FoodSSS</div>
+<div class="wab" style="min-height: 300px">
+<div class="bi an" style="animation-delay: 4s">Pongal combo from SMAARS FoodSSS: moringa rice mix + perandai podi for ₹[price], till [20 Jan].<span class="btn">Order the combo</span><small>11:09 am</small></div>
+<div class="bi an" style="animation-delay: 5s; opacity: .7; font-size: 12px">Reply STOP to stop offers.<small>11:09 am</small></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+</div>
+</div>
+<div data-flow="refer">
+<div>
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 32px 0"><div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600">Flow</div><div style="font-family: Manrope, sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -1px; margin-top: 6px">Refer and Earn</div></div>
+<section style="background: #0F0F13">
+<div class="step">
+<div class="tx">
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
+<h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Happy customers bring their friends</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">Every customer gets a personal code to share, in an apartment WhatsApp group or with a neighbour. The friend orders with the code, and once they pay, the customer gets the reward you choose.</p>
+<div class="who"><span><b style="background: #E59AB7"></b>Customer shares</span><span><b style="background: #9AA0AA"></b>Platform checks the code and the payment</span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: center">
+<div class="ph">
+<span class="tag">Sample</span>
+<div class="wah"><i>SF</i>Divya (Priya's friend)</div>
+<div class="wab" style="min-height: 250px">
+<div class="bo an" style="animation-delay: 0.3s">Hi, Priya told me about you. Code: PRIYA12. I'd like the ABC malt.<small>7:40 pm</small></div>
+<div class="bi an" style="animation-delay: 1.8s">Welcome, Divya! Your code gives you [a small gift] with your first order.<span class="btn">View catalogue</span><small>7:40 pm</small></div>
+</div>
+</div>
+<div class="scr" style="width: 250px">
+<span class="tag">Sample</span>
+<div style="padding: 20px 20px 4px; font-weight: 700; font-size: 15px">Refer & Earn</div>
+<div style="padding: 0 20px; font-size: 12.5px; color: #6B675E">Code PRIYA12</div>
+<div style="padding: 14px 20px 22px; display: flex; flex-direction: column; gap: 10px; font-size: 13px">
+<div class="an" style="animation-delay: 1s; padding: 10px 12px; border-radius: 10px; background: #DDF1E5; color: #12513A; font-size: 12.5px; line-height: 1.5"><b>Friend's order paid</b><br>Referred by Priya S.<br>Priya's reward: [reward you choose]</div>
+<div style="color: #6B675E">Reward goes out only after the friend pays</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+</div>
+</div>
+<div data-flow="dashboard">
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 32px 0"><div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600">Flow</div><div style="font-family: Manrope, sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -1px; margin-top: 6px">Your dashboard</div></div>
+<section class="dbsec">
+<p class="dblead">Everything above lands on one screen for you: this month's orders, what needs you today, and where your customers came from. The numbers below are an example to show the layout, not a forecast.</p>
+<figure class="dbwin">
+<div class="dbbar"><i></i><i></i><i></i><span>Home · [Month]</span><em>Example</em></div>
+<div class="dbapp">
+<nav class="dbside" aria-label="Sample dashboard menu"><b>SMAARS FoodSSS</b><span class="on">Home</span><span>Orders <u>3</u></span><span>Customers</span><span>Reviews</span><span>Offers</span><span>Reports</span></nav>
+<div class="dbmain">
+<div class="kpis">
+<div><small>Orders</small><strong>[N]</strong><span>This month</span></div>
+<div><small>Reorders</small><strong>[N]</strong><span>From reminders</span></div>
+<div><small>Google rating</small><strong>4.8 <em>★</em></strong><span>[N] reviews</span></div>
+<div><small>New customers</small><strong>[N]</strong><span>Said YES to offers: [N]</span></div>
+</div>
+<div class="dbgrid">
+<div class="dbcard">
+<h4>Needs you today</h4>
+<ul class="todo">
+<li><b class="r"></b>Call 1 unhappy customer<span>Replied "pack arrived late"</span></li>
+<li><b class="g"></b>Approve 2 review replies<span>Drafted, waiting for your OK</span></li>
+<li><b class="b"></b>3 orders to pack for Thursday<span>Padur, Navalur, Thaiyur</span></li>
+<li><b class="g"></b>Pongal offer draft<span>Reply YES on WhatsApp to send</span></li>
+</ul>
+</div>
+<div class="dbcard">
+<h4>Where orders came from</h4>
+<div class="bars">
+<div><span>Google post</span><i style="--w:.8"></i><b>[N]</b></div>
+<div><span>Google listing</span><i style="--w:.45"></i><b>[N]</b></div>
+<div><span>Pamphlets</span><i style="--w:.35"></i><b>[N]</b></div>
+<div><span>Website</span><i style="--w:.3"></i><b>[N]</b></div>
+<div><span>Referrals</span><i style="--w:.4"></i><b>[N]</b></div>
+<div><span>No code</span><i style="--w:.25"></i><b>[N]</b></div>
+</div>
+<p class="foot">Each order is matched to its source code, reminder or offer.</p>
+</div>
+</div>
+</div>
+</div>
+</figure>
+</section>
+</div>
+<div data-flow="report">
+<div>
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 32px 0"><div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600">Flow</div><div style="font-family: Manrope, sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -1px; margin-top: 6px">Monthly report and call</div></div>
+<section style="background: #0A0A0C">
+<div class="step" style="flex-direction: row-reverse">
+<div class="tx">
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
+<h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">On the 1st: the report, then a call</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">Every month you get a one-page report on WhatsApp: orders, reorders, reviews and where customers came from. Then we talk: what worked, what didn't, and next month's plan.</p>
+<div class="who"><span><b style="background: #C9A13B"></b>We review with you</span><span><b style="background: #9AA0AA"></b>Platform builds the report</span></div>
+</div>
+<div class="ph">
+<span class="tag">Sample</span>
+<div class="wah" style="background: #13224F"><i>AS</i>AS Groups · Monthly report</div>
+<div class="wab" style="background: #0E1530">
+<div class="bi an" style="animation-delay: .3s; background: #1B2A5C; max-width: 100%; width: 100%; box-sizing: border-box"><b style="color: #E3C77A">SMAARS FoodSSS · [Month]</b><div style="display: grid; grid-template-columns: 92px minmax(0,1fr) 30px; gap: 8px; align-items: center; margin-top: 10px; font-size: 12.5px"><span>Orders</span><span style="width: 100%; height: 7px; border-radius: 5px; background: linear-gradient(90deg,#C9A13B,#E3C77A); transform-origin: left; animation: grow 7s 0s infinite"></span><b>[N]</b></div><div style="display: grid; grid-template-columns: 92px minmax(0,1fr) 30px; gap: 8px; align-items: center; margin-top: 8px; font-size: 12.5px"><span>Reorders</span><span style="width: 70%; height: 7px; border-radius: 5px; background: linear-gradient(90deg,#C9A13B,#E3C77A); transform-origin: left; animation: grow 7s 0.2s infinite"></span><b>[N]</b></div><div style="display: grid; grid-template-columns: 92px minmax(0,1fr) 30px; gap: 8px; align-items: center; margin-top: 8px; font-size: 12.5px"><span>New reviews</span><span style="width: 40%; height: 7px; border-radius: 5px; background: linear-gradient(90deg,#C9A13B,#E3C77A); transform-origin: left; animation: grow 7s 0.4s infinite"></span><b>[N]</b></div><div style="display: grid; grid-template-columns: 92px minmax(0,1fr) 30px; gap: 8px; align-items: center; margin-top: 8px; font-size: 12.5px"><span>Referrals</span><span style="width: 30%; height: 7px; border-radius: 5px; background: linear-gradient(90deg,#C9A13B,#E3C77A); transform-origin: left; animation: grow 7s 0.6s infinite"></span><b>[N]</b></div><small style="text-align: left">Best channel: [Google post]</small></div>
+<div class="bi an" style="animation-delay: 2.2s; background: #1B2A5C">Our monthly call: [day, time]. We'll bring two ideas for next month.<small>9:00 am</small></div>
+</div>
+</div>
+</div>
+</section>
+
+</div>
+</div>
+<div data-flow="social">
+<div>
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 32px 0"><div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600">Flow</div><div style="font-family: Manrope, sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -1px; margin-top: 6px">Later: Instagram and Facebook</div></div>
+<section style="background: #0F0F13">
+<div class="step">
+<div class="tx">
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
+<h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Reels from your kitchen</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">When you are ready for Social, we choose the topics with you and write a short script. You film on your phone, and we edit and post. Ads run only in the weeks you choose; the first test week is free.</p>
+<div class="who"><span><b style="background: #C9A13B"></b>We plan, script and edit</span><span><b style="background: #7FA6E8"></b>You film and approve</span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: center">
+<div class="ph">
+<span class="tag">Sample</span>
+<div style="background: #111; min-height: 470px; position: relative; color: #fff; font-family: Inter, sans-serif">
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg,#3a2c1c,#1a140c)"></div>
+<div class="an" style="animation-delay: .4s; position: absolute; left: 16px; right: 16px; top: 40%; text-align: center; font: 600 20px Manrope, sans-serif">How we make<br>ABC malt at home</div>
+<div style="position: absolute; left: 14px; bottom: 18px; right: 60px; font-size: 12.5px; line-height: 1.4"><b>smaarsfoodsss</b><br>Apple, beetroot, carrot, dates, nuts, millets. [Your clip]</div>
+<div style="position: absolute; right: 14px; bottom: 22px; display: flex; flex-direction: column; gap: 14px; font-size: 13px; font-weight: 600">Like<br>Share</div>
+</div>
+</div>
+<div class="scr" style="width: 250px">
+<span class="tag">Sample</span>
+<div style="padding: 20px 20px 4px; font-weight: 700; font-size: 15px">Reel plan · [Month]</div>
+<div style="padding: 0 20px; font-size: 12.5px; color: #6B675E">Planned with you</div>
+<div style="padding: 14px 20px 22px; display: flex; flex-direction: column; gap: 10px; font-size: 13px">
+<div class="an" style="animation-delay: 0.3s; display: flex; gap: 10px; align-items: center"><span style="width: 22px; height: 22px; border-radius: 50%; background: #13224F; color: #E3C77A; display: grid; place-items: center; font-size: 12px; flex: none">•</span>Topic: "How we make ABC malt"</div>
+<div class="an" style="animation-delay: 0.9s; display: flex; gap: 10px; align-items: center"><span style="width: 22px; height: 22px; border-radius: 50%; background: #13224F; color: #E3C77A; display: grid; place-items: center; font-size: 12px; flex: none">•</span>Script: 5 short shots, 30 seconds</div>
+<div class="an" style="animation-delay: 1.5s; display: flex; gap: 10px; align-items: center"><span style="width: 22px; height: 22px; border-radius: 50%; background: #13224F; color: #E3C77A; display: grid; place-items: center; font-size: 12px; flex: none">•</span>You film on your phone</div>
+<div class="an" style="animation-delay: 2.1s; display: flex; gap: 10px; align-items: center"><span style="width: 22px; height: 22px; border-radius: 50%; background: #13224F; color: #E3C77A; display: grid; place-items: center; font-size: 12px; flex: none">•</span>We edit, add text and music</div>
+<div class="an" style="animation-delay: 2.7s; display: flex; gap: 10px; align-items: center"><span style="width: 22px; height: 22px; border-radius: 50%; background: #13224F; color: #E3C77A; display: grid; place-items: center; font-size: 12px; flex: none">✓</span>You approve, we post</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+</div>
+</div>
+
+</main>
+</div>
+
+<section style="background: #0F0F13; border-top: 1px solid rgba(201,161,59,.35)">
+<div style="max-width: 1180px; margin: 0 auto; padding: 100px 32px 70px; text-align: center">
+<h2 style="margin: 0 auto; max-width: 18ch; font-family: Manrope, sans-serif; font-weight: 200; font-size: 52px; line-height: 1.08; letter-spacing: -1.5px">Questions about <em style="font-family: 'Instrument Serif', serif; font-weight: 400; color: #E3C77A; letter-spacing: 0">your plan?</em></h2>
+<p style="margin: 18px auto 0; max-width: 56ch; font-size: 17px; line-height: 1.6; color: #A6A6AF">Send us a message or a voice note on WhatsApp. We'll adjust the plan to your answers.</p>
+<div style="margin-top: 32px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap">
+<a href="https://wa.me/917305579137?text=Hi%2C%20I%20have%20a%20question%20about%20the%20SMAARS%20FoodSSS%20plan" style="display: inline-flex; align-items: center; height: 48px; padding: 0 24px; border-radius: 99px; background: #25D366; color: #06210F; font-weight: 600; font-size: 15px; text-decoration: none">Message us on WhatsApp</a>
+<a href="tel:+917305579137" style="display: inline-flex; align-items: center; height: 48px; padding: 0 24px; border-radius: 99px; border: 1px solid rgba(255,255,255,.25); color: #F2EFE8; font-weight: 600; font-size: 15px; text-decoration: none">Call +91 73055 79137</a>
+</div>
+<p style="margin: 64px auto 0; max-width: 72ch; font-size: 13px; line-height: 1.6; color: #8A8A93">These are sample screens. Priya, Divya, Karthik and the messages are made up to show how the plan works; prices, pack sizes and dates in [brackets] are still to be filled in, and your results depend on your business. Messages go only to customers who agreed to receive them, and "STOP" ends them at once. Your WhatsApp, Google and social accounts stay in your name. We do not deliver orders.</p>
+</div>
+</section>
+</div>
+<script>
+{
+const FLOWS = [
+ { id: 'start', label: 'Launch', story: 'We check where you are today and set everything up in the first 30 days.' },
+ { id: 'found', label: 'Get found on Google', story: 'Priya searches for a health mix nearby and finds your listing and this week\'s post.' },
+ { id: 'order', label: 'Order on WhatsApp', story: 'She taps the post, orders from your catalogue, pays by UPI and says YES to updates.' },
+ { id: 'website', label: 'Your website', story: 'Customers across Chennai order online; you send the dry range by courier.' },
+ { id: 'reviews', label: 'Reviews', story: 'After delivery she is asked how it was, then leaves a Google review.' },
+ { id: 'bringback', label: 'Bring them back', story: 'Three weeks later a reminder brings her second order.' },
+ { id: 'festivals', label: 'Festival offers', story: 'At Pongal she gets the combo offer you approved.' },
+ { id: 'refer', label: 'Refer and Earn', story: 'She shares her code and her friend Divya orders.' },
+ { id: 'dashboard', label: 'Your dashboard', story: 'You see orders, what needs you today and where customers came from.' },
+ { id: 'report', label: 'Monthly report and call', story: 'The report shows which channel worked best.' },
+ { id: 'social', label: 'Later: Instagram reels', story: 'When you are ready: reels from your kitchen, planned and edited by us.' }
+];
+// Show only some steps: /digital-marketing/smaars-foodsss?flows=start,found,order
+const want = new URLSearchParams(location.search).get('flows');
+const on = want ? FLOWS.filter(f => want.split(',').includes(f.id)) : FLOWS;
+const onIds = on.map(f => f.id);
+document.querySelectorAll('[data-flow]').forEach(el => { if (el.dataset.flow !== 'all' && !onIds.includes(el.dataset.flow)) el.remove(); });
+const tabsEl = document.getElementById('tabs'), jEl = document.getElementById('journey');
+const btnBase = 'flex: 1 1 220px; display: flex; align-items: center; gap: 12px; text-align: left; cursor: pointer; min-height: 46px; padding: 8px 14px; border-radius: 12px; font: 500 14.5px Inter, sans-serif;';
+function render(tab) {
+  const items = on.map((f, i) => ({ id: f.id, label: f.label, num: String(i + 1) })).concat([{ id: 'all', label: 'All, joined up', num: '\u2211' }]);
+  tabsEl.innerHTML = '';
+  items.forEach(t => {
+    const b = document.createElement('button'); b.type = 'button';
+    const act = t.id === tab;
+    b.className = 'fl' + (act ? ' on' : '');
+    if (act) b.setAttribute('aria-current', 'true');
+    const n = document.createElement('span'); n.textContent = t.num; n.className = 'fn';
+    b.append(n, document.createTextNode(t.label));
+    b.addEventListener('click', () => { location.hash = t.id === 'all' ? 'all' : 'flow-' + t.id; });
+    tabsEl.appendChild(b);
+  });
+  document.querySelectorAll('[data-flow]').forEach(el => {
+    const id = el.dataset.flow;
+    el.hidden = !(tab === 'all' || id === tab);
+  });
+}
+on.forEach((f, i) => {
+  const li = document.createElement('li');
+  const b = document.createElement('button'); b.type = 'button';
+  const d = document.createElement('span'); d.className = 'd';
+  const n = document.createElement('span'); n.className = 'n'; n.textContent = String(i + 1).padStart(2, '0');
+  const tx = document.createElement('span');
+  const t = document.createElement('span'); t.className = 't'; t.textContent = f.label;
+  const s = document.createElement('span'); s.className = 's'; s.textContent = f.story;
+  tx.append(t, s);
+  const o = document.createElement('span'); o.className = 'o'; o.textContent = 'Open flow \u2192';
+  b.append(d, n, tx, o);
+  b.addEventListener('click', () => { location.hash = 'flow-' + f.id; });
+  li.appendChild(b); jEl.appendChild(li);
+});
+const sizeRoute = () => jEl.style.setProperty('--h', (jEl.offsetHeight - 52) + 'px');
+new ResizeObserver(sizeRoute).observe(jEl);
+function fromHash() {
+  const h = location.hash.replace('#', '');
+  const id = h.startsWith('flow-') ? h.slice(5) : 'all';
+  const tab = onIds.includes(id) ? id : 'all';
+  render(tab);
+  if (h) document.getElementById('flows-top').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+window.addEventListener('hashchange', fromHash);
+const dbObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('vis'); }), { threshold: .3 });
+document.querySelectorAll('.dbwin').forEach(el => dbObs.observe(el));
+const h0 = location.hash; render(onIds.includes(h0.replace('#flow-', '')) ? h0.replace('#flow-', '') : 'all');
+if (h0.startsWith('#flow-')) setTimeout(() => document.getElementById('flows-top').scrollIntoView({ block: 'start' }), 300);
+}
+</script>
+</body>
+</html>
