@@ -1,0 +1,4 @@
+# Internal files: kept in the repo, never served on the website
+docs/
+README.md
+TODO.md
