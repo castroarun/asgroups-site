@@ -108,8 +108,9 @@ a{color:#E3C77A}a:hover{color:#fff}
 <style>
 .jfwrap{--surface:#15151A;--line:rgba(255,255,255,.10);--line-strong:rgba(255,255,255,.22);--ink:#F2EFE8;--muted:#A6A6AF;--muted-2:#7E7E88;--gold-light:#E3C77A;--bg:#0A0A0C;--display:Manrope,Inter,sans-serif}
 .jfwrap *,.jfwrap *::before,.jfwrap *::after{box-sizing:border-box}
-.jf{margin-top:44px;overflow-x:auto;padding-bottom:10px;scrollbar-width:thin}
-.jfrow{display:grid;grid-template-columns:118px repeat(11,minmax(84px,1fr));min-width:1080px;position:relative}
+.jf{margin-top:44px}
+.jfrow{display:grid;grid-template-columns:118px repeat(6,minmax(0,1fr));position:relative}
+.jfrow+.jfrow{margin-top:36px}
 .jflab{font-family:var(--display);font-weight:600;font-size:15px;color:var(--ink);display:flex;align-items:center}
 .jfside{display:flex;flex-direction:column;justify-content:space-between;padding:0 0 4px}
 .jfi{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;align-items:center;text-align:center;border-radius:12px}
@@ -122,9 +123,9 @@ a{color:#E3C77A}a:hover{color:#fff}
 .jfic svg{width:24px;height:24px;fill:none;stroke:var(--c);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .jfo{font-size:13.5px;color:var(--muted);line-height:1.3;margin-top:10px;padding:0 6px}
 .jfn{font:600 11px Manrope,sans-serif;color:var(--muted-2);margin-top:8px;letter-spacing:.5px}
-.jfl{position:absolute;left:118px;right:0;top:79px;height:2px;background:linear-gradient(90deg,#C9A13B,#E59AB7 55%,#9AA6E6);border-radius:2px;opacity:.55}
+.jfl{position:absolute;left:118px;right:calc((100% - 118px)/12);top:79px;height:2px;background:linear-gradient(90deg,#C9A13B,#E59AB7 55%,#9AA6E6);border-radius:2px;opacity:.55}
 .jfpulse{position:absolute;top:50%;left:0;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.12),0 0 18px 6px var(--pc,#C9A13B);transition:left .9s cubic-bezier(.65,0,.35,1),box-shadow .9s;opacity:0}
-.jf.vis .jfpulse{opacity:1}
+.jf.vis .jfrow.on .jfpulse{opacity:1}
 .jfi .jfic,.jfi .jfo,.jfi .jfa{transition:all .45s ease}
 .jfi.act .jfic,.jfi:hover .jfic{border-color:var(--c);box-shadow:0 0 0 4px color-mix(in srgb,var(--c) 22%,transparent),0 10px 24px rgba(0,0,0,.4);transform:translateY(-3px);background:color-mix(in srgb,var(--c) 14%,var(--surface))}
 .jfi.act .jfo,.jfi:hover .jfo{color:var(--ink)}
@@ -135,6 +136,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 .jfhead{display:none}
 @media (min-width:761px){.jf.vis .jfi{transition-delay:calc(var(--n)*70ms)}}
 @media (max-width:760px){
+  .jfrow+.jfrow{margin-top:0}
   .jfa.none{display:none}
   .jf{overflow:visible;margin-top:28px}
   .jfrow{display:flex;flex-direction:column;min-width:0;position:relative;padding-left:28px}
@@ -173,7 +175,8 @@ a{color:#E3C77A}a:hover{color:#fff}
 <section style="max-width: 1180px; margin: 0 auto; padding: 110px 32px 70px">
 <p style="display: inline-block; margin: 0 0 22px; font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #0A0A0C; background: #E3C77A; padding: 5px 12px; border-radius: 99px">Prepared for SMAARS FoodSSS · sample screens</p>
 <h1 style="margin: 0; max-width: 16ch; font-family: Manrope, sans-serif; font-weight: 200; font-size: 68px; line-height: 1.04; letter-spacing: -2.5px">How your plan works, <em style="font-family: 'Instrument Serif', serif; font-weight: 400; color: #E3C77A; letter-spacing: 0">step by step.</em></h1>
-<p style="margin: 24px 0 0; max-width: 62ch; font-size: 18px; line-height: 1.6; color: #A6A6AF">We follow one sample customer, Priya from Padur, from finding you on Google to ordering again and bringing a friend. At each step you see what we do, what you do, and the exact message or screen. Pick a step on the left, or open All to see how they join up.</p>
+<p style="margin: 24px 0 0; max-width: 62ch; font-size: 18px; line-height: 1.6; color: #A6A6AF">We follow one sample customer, Priya from Padur, from finding you on Google to ordering again and bringing a friend. At each step you see what we do, what you do, and the exact message or screen. Start with Launch below, or pick any step on the left.</p>
+<a href="#summary" style="display: inline-flex; align-items: center; gap: 8px; margin-top: 22px; height: 40px; padding: 0 18px; border-radius: 99px; border: 1px solid rgba(227,199,122,.5); color: #E3C77A; font-weight: 600; font-size: 14px; text-decoration: none">Jump to the summary of all steps ↓</a>
 <div style="margin-top: 40px; display: flex; flex-wrap: wrap; gap: 16px; align-items: stretch">
 <div style="flex: 1 1 320px; background: #15151A; border: 1px solid rgba(255,255,255,.1); border-radius: 18px; padding: 22px 24px">
 <div style="font-size: 12px; letter-spacing: 1.6px; text-transform: uppercase; color: #E3C77A; font-weight: 600">Your goal</div>
@@ -195,22 +198,9 @@ a{color:#E3C77A}a:hover{color:#fff}
 <div style="display: flex; flex-wrap: wrap; gap: 0 6px; border-top: 1px solid rgba(255,255,255,.08)">
 <div id="tabs" style="display: contents"></div>
 </div>
-<p style="margin: 18px 0 0; font-size: 13px; line-height: 1.55; color: #8A8A93">Launch and Grow cover steps 1 to 10. Instagram and Facebook come later, when you are ready.</p>
+<p style="margin: 18px 0 0; font-size: 13px; line-height: 1.55; color: #8A8A93">Launch and Grow cover steps 01 to 12. Instagram reels (step 13) come later, when you are ready.</p>
 </nav>
 <main style="flex: 999 1 560px; min-width: 0">
-<div data-flow="all">
-<section style="max-width: 1180px; margin: 0 auto; padding: 56px 32px 24px">
-<div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600">All steps together</div>
-<h2 style="margin: 8px 0 10px; font-family: Manrope, sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -1px">One customer, one record, <em style="font-family: 'Instrument Serif', serif; font-weight: 400; color: #E3C77A; letter-spacing: 0">every step joined up.</em></h2>
-<p style="margin: 0; max-width: 64ch; font-size: 17px; line-height: 1.6; color: #A6A6AF">Along the top, what your customer does. Below, what we do at that moment. Every step feeds the same customer record, so your report shows where each customer found you and what brought them back. Tap any step to open it.</p>
-<div class="jfwrap"><div class="jf" role="list" aria-label="What your customer does and what we do">
-<div class="jfrow"><span class="jfrail" aria-hidden="true"></span><span class="jfl" aria-hidden="true"><span class="jfpulse"></span></span>
-<div class="jfside" aria-hidden="true"><span class="jflab" style="height:62px">Your customer</span><span class="jflab" style="height:64px">What we do</span></div>
-<button type="button" class="jfi" data-go="start" style="--n:0;--c:#C9A13B" aria-label="Step 1: We we set everything up. Open this step"><span class="jfa none"></span><span class="jfdot"></span><span class="jfstem"></span><span class="jfarr" aria-hidden="true"></span><span class="jfic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9zM9 12l2 2 4-4M9 17h6"/></svg></span><span class="jfo">We set everything up</span><span class="jfn">01 · Open</span></button><button type="button" class="jfi" data-go="found" style="--n:1;--c:#CFA348" aria-label="Step 2: Customer searches google for you. We show a complete listing with your products. Open this step"><span class="jfa">Searches Google for you</span><span class="jfdot"></span><span class="jfstem"></span><span class="jfarr" aria-hidden="true"></span><span class="jfic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg></span><span class="jfo">Show a complete listing with your products</span><span class="jfn">02 · Open</span></button><button type="button" class="jfi" data-go="order" style="--n:2;--c:#D5A456" aria-label="Step 3: Customer orders on whatsapp. We save the customer and where they came from. Open this step"><span class="jfa">Orders on WhatsApp</span><span class="jfdot"></span><span class="jfstem"></span><span class="jfarr" aria-hidden="true"></span><span class="jfic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.2 11h10.5L20 7H6.2"/><circle cx="9" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg></span><span class="jfo">Save the customer and where they came from</span><span class="jfn">03 · Open</span></button><button type="button" class="jfi" data-go="website" style="--n:3;--c:#D9A262" aria-label="Step 4: Customer orders on your website. We take the order and payment online. Open this step"><span class="jfa">Orders on your website</span><span class="jfdot"></span><span class="jfstem"></span><span class="jfarr" aria-hidden="true"></span><span class="jfic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.5 5.4 3.5 8.5s-1 5.9-3.5 8.5c-2.5-2.6-3.5-5.4-3.5-8.5s1-5.9 3.5-8.5z"/></svg></span><span class="jfo">Take the order and payment online</span><span class="jfn">04 · Open</span></button><button type="button" class="jfi" data-go="reviews" style="--n:4;--c:#DE9E73" aria-label="Step 5: Customer receives the order. We ask how it was, share the review link. Open this step"><span class="jfa">Receives the order</span><span class="jfdot"></span><span class="jfstem"></span><span class="jfarr" aria-hidden="true"></span><span class="jfic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg></span><span class="jfo">Ask how it was, share the review link</span><span class="jfn">05 · Open</span></button><button type="button" class="jfi" data-go="bringback" style="--n:5;--c:#E29A86" aria-label="Step 6: Customer runs low on a pack. We send a reorder reminder. Open this step"><span class="jfa">Runs low on a pack</span><span class="jfdot"></span><span class="jfstem"></span><span class="jfarr" aria-hidden="true"></span><span class="jfic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></span><span class="jfo">Send a reorder reminder</span><span class="jfn">06 · Open</span></button><button type="button" class="jfi" data-go="festivals" style="--n:6;--c:#E59AB7" aria-label="Step 7: Customer celebrates a festival. We send your festival offer. Open this step"><span class="jfa">Celebrates a festival</span><span class="jfdot"></span><span class="jfstem"></span><span class="jfarr" aria-hidden="true"></span><span class="jfic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><span class="jfo">Send your festival offer</span><span class="jfn">07 · Open</span></button><button type="button" class="jfi" data-go="refer" style="--n:7;--c:#D99EC6" aria-label="Step 8: Customer orders again and again. We give them a Refer &amp; Earn code. Open this step"><span class="jfa">Orders again and again</span><span class="jfdot"></span><span class="jfstem"></span><span class="jfarr" aria-hidden="true"></span><span class="jfic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><path d="M18 8v6M15 11h6"/></svg></span><span class="jfo">Give them a Refer &amp; Earn code</span><span class="jfn">08 · Open</span></button><button type="button" class="jfi" data-go="dashboard" style="--n:8;--c:#C6A1D2" aria-label="Step 9: We show you every order on one screen. Open this step"><span class="jfa none"></span><span class="jfdot"></span><span class="jfstem"></span><span class="jfarr" aria-hidden="true"></span><span class="jfic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="M3.5 9h17M9 9v11"/></svg></span><span class="jfo">Show you every order on one screen</span><span class="jfn">09 · Open</span></button><button type="button" class="jfi" data-go="report" style="--n:9;--c:#B2A4DC" aria-label="Step 10: We send your monthly report, then call you. Open this step"><span class="jfa none"></span><span class="jfdot"></span><span class="jfstem"></span><span class="jfarr" aria-hidden="true"></span><span class="jfic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V5M16 20v-7M21 20H3"/></svg></span><span class="jfo">Send your monthly report, then call you</span><span class="jfn">10 · Open</span></button><button type="button" class="jfi" data-go="social" style="--n:10;--c:#9AA6E6" aria-label="Step 11: Customer scrolls instagram. We show reels from your kitchen (later). Open this step"><span class="jfa">Scrolls Instagram</span><span class="jfdot"></span><span class="jfstem"></span><span class="jfarr" aria-hidden="true"></span><span class="jfic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M10.5 9.5v5l4-2.5z"/></svg></span><span class="jfo">Show reels from your kitchen (later)</span><span class="jfn">11 · Open</span></button>
-</div>
-</div></div>
-</section>
-</div>
 <div data-flow="start">
 <div>
 <div style="max-width: 1180px; margin: 0 auto; padding: 56px 32px 0"><div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600">Flow</div><div style="font-family: Manrope, sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -1px; margin-top: 6px">Launch</div></div>
@@ -272,8 +262,8 @@ a{color:#E3C77A}a:hover{color:#fff}
 <section style="background: #0F0F13">
 <div class="step">
 <div class="tx">
-<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
-<h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Found by people searching nearby</h2>
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">03</div>
+<h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Found when people search for you</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">We fix your listing and post every week, scheduled a month ahead. Someone hears about you from a friend and searches your name, or searches "millet products Kelambakkam", and finds a complete listing with your products, reviews and a WhatsApp button. Each post is written by us and approved by you.</p>
 <div class="who"><span><b style="background: #C9A13B"></b>We fix and post weekly</span><span><b style="background: #E59AB7"></b>Customer searches</span></div>
 </div>
@@ -301,7 +291,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <section style="background: #0A0A0C">
 <div class="step" style="flex-direction: row-reverse">
 <div class="tx">
-<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">04</div>
 <h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">From a Google post to a paid order</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">The customer taps the post, and WhatsApp opens with a message already typed that tells us where they came from. They pick from your catalogue and pay by UPI link. You pack the order; the customer and the source are saved without anyone typing.</p>
 <div class="who"><span><b style="background: #E59AB7"></b>Customer orders</span><span><b style="background: #7FA6E8"></b>You confirm and pack</span><span><b style="background: #9AA0AA"></b>Platform saves the source</span></div>
@@ -334,7 +324,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <section style="background: #0F0F13">
 <div class="step">
 <div class="tx">
-<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">02</div>
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">05</div>
 <h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Asking permission once</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">After the first order, the customer is asked if they want reminders and offers. Only those who reply YES ever get them, and STOP ends them at once.</p>
 <div class="who"><span><b style="background: #9AA0AA"></b>Platform asks</span><span><b style="background: #E59AB7"></b>Customer replies YES</span></div>
@@ -359,7 +349,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <section style="background: #0F0F13">
 <div class="step">
 <div class="tx">
-<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">06</div>
 <h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Customers anywhere in Chennai order online</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">Your website shows the full menu with photos and prices. Customers outside your delivery area pay online, and you send the dry range by a courier you book. Every website order is tagged, so you know it came from the site.</p>
 <div class="who"><span><b style="background: #C9A13B"></b>We build and look after it</span><span><b style="background: #E59AB7"></b>Customer orders and pays</span><span><b style="background: #7FA6E8"></b>You pack and book the courier</span></div>
@@ -397,7 +387,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <section style="background: #0A0A0C">
 <div class="step" style="flex-direction: row-reverse">
 <div class="tx">
-<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">07</div>
 <h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">After delivery: a check-in, then a review</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">Two days after delivery the customer gets a friendly check-in. Everyone receives the same review link, whatever they replied, as Google's rules require. If someone is unhappy, you get an alert to call them. You approve a short reply to each review.</p>
 <div class="who"><span><b style="background: #9AA0AA"></b>Platform checks in</span><span><b style="background: #E59AB7"></b>Customer reviews</span><span><b style="background: #7FA6E8"></b>You approve replies</span></div>
@@ -423,7 +413,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <section style="background: #0F0F13">
 <div class="step">
 <div class="tx">
-<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">08</div>
 <h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Reminders before they run out</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">When a pack is likely to run low, the customer gets a reminder from your own number. Birthday wishes and a "we miss you" note go out too. Each reorder is matched to the message that brought it.</p>
 <div class="who"><span><b style="background: #9AA0AA"></b>Platform sends reminders</span><span><b style="background: #E59AB7"></b>Customer reorders</span></div>
@@ -461,7 +451,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <section style="background: #0A0A0C">
 <div class="step" style="flex-direction: row-reverse">
 <div class="tx">
-<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">09</div>
 <h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">3 to 4 festival offers a year, approved in one tap</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">Before Pongal or Diwali, we draft an offer and send it to you on WhatsApp. You reply YES, and it goes out only to customers who agreed to offers. Nothing goes out without your OK.</p>
 <div class="who"><span><b style="background: #C9A13B"></b>We draft</span><span><b style="background: #7FA6E8"></b>You reply YES</span><span><b style="background: #9AA0AA"></b>Platform sends</span></div>
@@ -496,7 +486,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <section style="background: #0F0F13">
 <div class="step">
 <div class="tx">
-<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">10</div>
 <h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Happy customers bring their friends</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">Every customer gets a personal code to share, in an apartment WhatsApp group or with a neighbour. The friend orders with the code, and once they pay, the customer gets the reward you choose.</p>
 <div class="who"><span><b style="background: #E59AB7"></b>Customer shares</span><span><b style="background: #9AA0AA"></b>Platform checks the code and the payment</span></div>
@@ -528,6 +518,8 @@ a{color:#E3C77A}a:hover{color:#fff}
 <div data-flow="dashboard">
 <div style="max-width: 1180px; margin: 0 auto; padding: 56px 32px 0"><div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600">Flow</div><div style="font-family: Manrope, sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -1px; margin-top: 6px">Your dashboard</div></div>
 <section class="dbsec">
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">11</div>
+<h2 style="margin: -18px 0 0; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Everything on one screen</h2>
 <p class="dblead">Everything above lands on one screen for you: this month's orders, what needs you today, and where your customers came from. The numbers below are an example to show the layout, not a forecast.</p>
 <figure class="dbwin">
 <div class="dbbar"><i></i><i></i><i></i><span>Home · [Month]</span><em>Example</em></div>
@@ -574,7 +566,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <section style="background: #0A0A0C">
 <div class="step" style="flex-direction: row-reverse">
 <div class="tx">
-<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">12</div>
 <h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">On the 1st: the report, then a call</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">Every month you get a one-page report on WhatsApp: orders, reorders, reviews and where customers came from. Then we talk: what worked, what didn't, and next month's plan.</p>
 <div class="who"><span><b style="background: #C9A13B"></b>We review with you</span><span><b style="background: #9AA0AA"></b>Platform builds the report</span></div>
@@ -598,7 +590,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <section style="background: #0F0F13">
 <div class="step">
 <div class="tx">
-<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
+<div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">13</div>
 <h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Reels from your kitchen</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A6A6AF">When you are ready for Social, we choose the topics with you and write a short script. You film on your phone, and we edit and post. Ads run only in the weeks you choose; the first test week is free.</p>
 <div class="who"><span><b style="background: #C9A13B"></b>We plan, script and edit</span><span><b style="background: #7FA6E8"></b>You film and approve</span></div>
@@ -632,6 +624,23 @@ a{color:#E3C77A}a:hover{color:#fff}
 </div>
 </div>
 
+<div data-flow="all">
+<section id="summary" style="scroll-margin-top: 70px; max-width: 1180px; margin: 0 auto; padding: 72px 32px 72px; border-top: 1px solid rgba(255,255,255,.08)">
+<div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600">Summary · all steps together</div>
+<h2 style="margin: 8px 0 10px; font-family: Manrope, sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -1px">One customer, one record, <em style="font-family: 'Instrument Serif', serif; font-weight: 400; color: #E3C77A; letter-spacing: 0">every step joined up.</em></h2>
+<p style="margin: 0; max-width: 64ch; font-size: 17px; line-height: 1.6; color: #A6A6AF">Along the top, what your customer does. Below, what we do at that moment. Every step feeds the same customer record, so your report shows where each customer found you and what brought them back. Tap any step to open it.</p>
+<div class="jfwrap"><div class="jf" role="list" aria-label="What your customer does and what we do">
+<div class="jfrow"><span class="jfrail" aria-hidden="true"></span><span class="jfl" aria-hidden="true"><span class="jfpulse"></span></span>
+<div class="jfside" aria-hidden="true"><span class="jflab" style="height:62px">Your customer</span><span class="jflab" style="height:64px">What we do</span></div>
+<button type="button" class="jfi" data-go="start" style="--n:0;--c:#C9A13B" aria-label="Step 01: We set everything up. Open this step"><span class="jfa none"></span><span class="jfdot"></span><span class="jfstem"></span><span class="jfarr" aria-hidden="true"></span><span class="jfic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9zM9 12l2 2 4-4M9 17h6"/></svg></span><span class="jfo">We set everything up</span><span class="jfn">Step 01 →</span></button><button type="button" class="jfi" data-go="found" style="--n:1;--c:#CFA348" aria-label="Step 03: Customer searches google for you. We show a complete listing with your products. Open this step"><span class="jfa">Searches Google for you</span><span class="jfdot"></span><span class="jfstem"></span><span class="jfarr" aria-hidden="true"></span><span class="jfic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg></span><span class="jfo">Show a complete listing with your products</span><span class="jfn">Step 03 →</span></button><button type="button" class="jfi" data-go="order" style="--n:2;--c:#D5A456" aria-label="Step 04: Customer orders on whatsapp. We save the customer and where they came from. Open this step"><span class="jfa">Orders on WhatsApp</span><span class="jfdot"></span><span class="jfstem"></span><span class="jfarr" aria-hidden="true"></span><span class="jfic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.2 11h10.5L20 7H6.2"/><circle cx="9" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg></span><span class="jfo">Save the customer and where they came from</span><span class="jfn">Step 04 →</span></button><button type="button" class="jfi" data-go="website" style="--n:3;--c:#D9A262" aria-label="Step 06: Customer orders on your website. We take the order and payment online. Open this step"><span class="jfa">Orders on your website</span><span class="jfdot"></span><span class="jfstem"></span><span class="jfarr" aria-hidden="true"></span><span class="jfic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.5 5.4 3.5 8.5s-1 5.9-3.5 8.5c-2.5-2.6-3.5-5.4-3.5-8.5s1-5.9 3.5-8.5z"/></svg></span><span class="jfo">Take the order and payment online</span><span class="jfn">Step 06 →</span></button><button type="button" class="jfi" data-go="reviews" style="--n:4;--c:#DE9E73" aria-label="Step 07: Customer receives the order. We ask how it was, share the review link. Open this step"><span class="jfa">Receives the order</span><span class="jfdot"></span><span class="jfstem"></span><span class="jfarr" aria-hidden="true"></span><span class="jfic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg></span><span class="jfo">Ask how it was, share the review link</span><span class="jfn">Step 07 →</span></button><button type="button" class="jfi" data-go="bringback" style="--n:5;--c:#E29A86" aria-label="Step 08: Customer runs low on a pack. We send a reorder reminder. Open this step"><span class="jfa">Runs low on a pack</span><span class="jfdot"></span><span class="jfstem"></span><span class="jfarr" aria-hidden="true"></span><span class="jfic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></span><span class="jfo">Send a reorder reminder</span><span class="jfn">Step 08 →</span></button>
+</div>
+<div class="jfrow"><span class="jfrail" aria-hidden="true"></span><span class="jfl" aria-hidden="true"><span class="jfpulse"></span></span>
+<div class="jfside" aria-hidden="true"><span class="jflab" style="height:62px">Your customer</span><span class="jflab" style="height:64px">What we do</span></div>
+<button type="button" class="jfi" data-go="festivals" style="--n:0;--c:#E59AB7" aria-label="Step 09: Customer celebrates a festival. We send your festival offer. Open this step"><span class="jfa">Celebrates a festival</span><span class="jfdot"></span><span class="jfstem"></span><span class="jfarr" aria-hidden="true"></span><span class="jfic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><span class="jfo">Send your festival offer</span><span class="jfn">Step 09 →</span></button><button type="button" class="jfi" data-go="refer" style="--n:1;--c:#D99EC6" aria-label="Step 10: Customer orders again and again. We give them a Refer &amp; Earn code. Open this step"><span class="jfa">Orders again and again</span><span class="jfdot"></span><span class="jfstem"></span><span class="jfarr" aria-hidden="true"></span><span class="jfic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><path d="M18 8v6M15 11h6"/></svg></span><span class="jfo">Give them a Refer &amp; Earn code</span><span class="jfn">Step 10 →</span></button><button type="button" class="jfi" data-go="dashboard" style="--n:2;--c:#C6A1D2" aria-label="Step 11: We show you every order on one screen. Open this step"><span class="jfa none"></span><span class="jfdot"></span><span class="jfstem"></span><span class="jfarr" aria-hidden="true"></span><span class="jfic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="M3.5 9h17M9 9v11"/></svg></span><span class="jfo">Show you every order on one screen</span><span class="jfn">Step 11 →</span></button><button type="button" class="jfi" data-go="report" style="--n:3;--c:#B2A4DC" aria-label="Step 12: We send your monthly report, then call you. Open this step"><span class="jfa none"></span><span class="jfdot"></span><span class="jfstem"></span><span class="jfarr" aria-hidden="true"></span><span class="jfic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V5M16 20v-7M21 20H3"/></svg></span><span class="jfo">Send your monthly report, then call you</span><span class="jfn">Step 12 →</span></button><button type="button" class="jfi" data-go="social" style="--n:4;--c:#9AA6E6" aria-label="Step 13: Customer scrolls instagram. We show reels from your kitchen (later). Open this step"><span class="jfa">Scrolls Instagram</span><span class="jfdot"></span><span class="jfstem"></span><span class="jfarr" aria-hidden="true"></span><span class="jfic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M10.5 9.5v5l4-2.5z"/></svg></span><span class="jfo">Show reels from your kitchen (later)</span><span class="jfn">Step 13 →</span></button>
+</div>
+</div></div>
+</section>
+</div>
 </main>
 </div>
 
@@ -670,16 +679,17 @@ document.querySelectorAll('[data-flow]').forEach(el => { if (el.dataset.flow !==
 const tabsEl = document.getElementById('tabs');
 const btnBase = 'flex: 1 1 220px; display: flex; align-items: center; gap: 12px; text-align: left; cursor: pointer; min-height: 46px; padding: 8px 14px; border-radius: 12px; font: 500 14.5px Inter, sans-serif;';
 function render(tab) {
-  const items = on.map((f, i) => ({ id: f.id, label: f.label, num: String(i + 1) })).concat([{ id: 'all', label: 'All, joined up', num: '\u2211' }]);
+  const FIRST = {start:'01',found:'03',order:'04',website:'06',reviews:'07',bringback:'08',festivals:'09',refer:'10',dashboard:'11',report:'12',social:'13'};
+  const items = [{ id: 'all', label: 'All steps', num: '' }].concat(on.map(f => ({ id: f.id, label: f.label, num: FIRST[f.id] || '' }))).concat([{ id: 'summary', label: 'Summary', num: '\u2211' }]);
   tabsEl.innerHTML = '';
   items.forEach(t => {
     const b = document.createElement('button'); b.type = 'button';
-    const act = t.id === tab;
+    const act = t.id === tab || (t.id === 'summary' && tab === 'all' && location.hash === '#summary' && false);
     b.className = 'fl' + (act ? ' on' : '');
     if (act) b.setAttribute('aria-current', 'true');
     const n = document.createElement('span'); n.textContent = t.num; n.className = 'fn';
     b.append(n, document.createTextNode(t.label));
-    b.addEventListener('click', () => { location.hash = t.id === 'all' ? 'all' : 'flow-' + t.id; });
+    b.addEventListener('click', () => { location.hash = t.id === 'all' ? 'all' : t.id === 'summary' ? 'summary' : 'flow-' + t.id; });
     tabsEl.appendChild(b);
   });
   document.querySelectorAll('[data-flow]').forEach(el => {
@@ -691,15 +701,15 @@ document.querySelectorAll('.jfi').forEach(b => { if (!onIds.includes(b.dataset.g
 (function(){
   const jf = document.querySelector('.jf'); if (!jf) return;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, mobile = matchMedia('(max-width:760px)');
-  const items = [...jf.querySelectorAll('.jfi')], line = jf.querySelector('.jfl'), pulse = jf.querySelector('.jfpulse'), rail = jf.querySelector('.jfrail'), row = jf.querySelector('.jfrow');
+  const items = [...jf.querySelectorAll('.jfi')];
   let idx = 0, timer = null;
-  function setAct(i){ items.forEach((n,k)=>n.classList.toggle('act',k===i)); if(!mobile.matches && line && items[i]){ const lr=line.getBoundingClientRect(), d=items[i].querySelector('.jfdot').getBoundingClientRect(); pulse.style.left=(d.left+d.width/2-lr.left)+'px'; pulse.style.setProperty('--pc', getComputedStyle(items[i]).getPropertyValue('--c')); } }
+  function setAct(i){ items.forEach((n,k)=>n.classList.toggle('act',k===i)); if(!mobile.matches && items[i]){ const rw=items[i].closest('.jfrow'); jf.querySelectorAll('.jfrow').forEach(r=>r.classList.toggle('on',r===rw)); const ln=rw.querySelector('.jfl'), pl=rw.querySelector('.jfpulse'); const lr=ln.getBoundingClientRect(), d=items[i].querySelector('.jfdot').getBoundingClientRect(); pl.style.left=(d.left+d.width/2-lr.left)+'px'; pl.style.setProperty('--pc', getComputedStyle(items[i]).getPropertyValue('--c')); } }
   function start(){ if(timer||reduce||mobile.matches||!items.length) return; setAct(idx); timer=setInterval(()=>{ idx=(idx+1)%items.length; setAct(idx); },1700); }
   function stop(){ clearInterval(timer); timer=null; }
   new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ jf.classList.add('vis'); start(); } else stop(); }),{threshold:.2}).observe(jf);
   const io2 = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('in'); }),{threshold:.5, rootMargin:'0px 0px -10% 0px'});
   items.forEach(n=>io2.observe(n));
-  function railUpd(){ if(!mobile.matches||!rail) return; const r=row.getBoundingClientRect(), mid=innerHeight*0.7; rail.style.height=Math.max(0,Math.min(r.height-16, mid-r.top))+'px'; let best=-1; items.forEach((n,k)=>{ if(n.getBoundingClientRect().top<mid) best=k; }); items.forEach((n,k)=>n.classList.toggle('act',k===best)); }
+  function railUpd(){ if(!mobile.matches) return; const mid=innerHeight*0.7; jf.querySelectorAll('.jfrow').forEach(rw=>{ const r=rw.getBoundingClientRect(), rl=rw.querySelector('.jfrail'); if(rl) rl.style.height=Math.max(0,Math.min(r.height-16, mid-r.top))+'px'; }); let best=-1; items.forEach((n,k)=>{ if(n.getBoundingClientRect().top<mid) best=k; }); items.forEach((n,k)=>n.classList.toggle('act',k===best)); }
   addEventListener('scroll',()=>requestAnimationFrame(railUpd),{passive:true}); railUpd();
   mobile.addEventListener('change',()=>{ stop(); items.forEach(n=>n.classList.remove('act')); start(); railUpd(); });
   addEventListener('resize',()=>{ if(timer) setAct(idx); });
@@ -711,12 +721,14 @@ function fromHash() {
   const id = h.startsWith('flow-') ? h.slice(5) : 'all';
   const tab = onIds.includes(id) ? id : 'all';
   render(tab);
-  if (h) document.getElementById('flows-top').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  if (h === 'summary') { const sm = document.getElementById('summary'); if (sm) sm.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  else if (h) document.getElementById('flows-top').scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 window.addEventListener('hashchange', fromHash);
 const dbObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('vis'); }), { threshold: .3 });
 document.querySelectorAll('.dbwin').forEach(el => dbObs.observe(el));
 const h0 = location.hash; render(onIds.includes(h0.replace('#flow-', '')) ? h0.replace('#flow-', '') : 'all');
+if (h0 === '#summary') setTimeout(() => { const sm = document.getElementById('summary'); if (sm) sm.scrollIntoView({ block: 'start' }); }, 300);
 if (h0.startsWith('#flow-')) setTimeout(() => document.getElementById('flows-top').scrollIntoView({ block: 'start' }), 300);
 }
 </script>
