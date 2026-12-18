@@ -171,11 +171,27 @@ a{color:#E3C77A}a:hover{color:#fff}
 .pipe .c.won{background:#DDF1E5}
 .callbar{margin:10px 14px 16px;background:#13224F;color:#F2EFE8;border-radius:10px;padding:9px 12px;font-size:12.5px;line-height:1.4}
 .callbar b{color:#E3C77A}
-.tx .pts{margin:0;padding:0 0 0 20px;font-size:17px;line-height:1.5;color:#A6A6AF}
-.tx .pts li+li{margin-top:8px}
-.tx .pts li::marker{color:#C9A13B}
+.lead{margin:0 0 14px;font:600 19px/1.4 Manrope,Inter,sans-serif;color:#F2EFE8;padding:10px 14px;background:rgba(201,161,59,.12);border-radius:10px}
+.pts{margin:0;padding:0 0 0 20px;font-size:17px;line-height:1.5;color:#A6A6AF}
+.pts li+li{margin-top:8px}
+.pts li::marker{color:#C9A13B}
 .dblead2{margin:0;padding:0 0 0 20px;max-width:66ch;font-size:17px;line-height:1.5;color:#A6A6AF}.dblead2 li+li{margin-top:6px}.dblead2 li::marker{color:#C9A13B}
 .goal{margin:10px 0 0;padding:0 0 0 20px;font-size:15px;line-height:1.5;color:#A6A6AF}.goal li+li{margin-top:6px}.goal li::marker{color:#C9A13B}
+.cost{max-width:1180px;margin:0 auto;padding:40px 32px 96px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:8px}
+.ccol{background:#15151A;border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:20px 22px}
+.ccol h3{margin:0 0 6px;font:600 13px Inter,sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:#E3C77A}
+.cr{display:flex;justify-content:space-between;gap:14px;padding:14px 0;border-top:1px solid rgba(255,255,255,.08)}
+.ccol h3+.cr{border-top:0}
+.cr b{display:block;font:600 16px Manrope,sans-serif;color:#F2EFE8}
+.cr span{display:block;font-size:13.5px;line-height:1.45;color:#A6A6AF;margin-top:3px}
+.cr .cn{color:#E3C77A;font-size:12.5px}
+.cr strong{font:600 18px Manrope,sans-serif;color:#F2EFE8;white-space:nowrap}
+.ctot{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:6px;padding:14px 16px;border-radius:12px;background:rgba(201,161,59,.14)}
+.ctot span{font-weight:600;color:#E3C77A}.ctot strong{font:600 20px Manrope,sans-serif;color:#F2EFE8}.ctot strong{white-space:nowrap;text-align:right}.ctot em{display:block;font-style:normal;font:400 12.5px Inter,sans-serif;color:#A6A6AF}
+.cnote{margin:14px 0 0;font-size:13.5px;line-height:1.5;color:#8A8A93}
+.cfoot{margin-top:24px}
+@media (max-width:700px){.cost{padding:28px 18px 64px}}
 .focus{font-size:13.5px;line-height:1.55;color:#8A8A93}
 @media (max-width:700px){.pipe{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
@@ -195,7 +211,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <p style="display: inline-block; margin: 0 0 22px; font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #0A0A0C; background: #E3C77A; padding: 5px 12px; border-radius: 99px">Prepared for Anu Builders · sample screens</p>
 <h1 style="margin: 0; max-width: 16ch; font-family: Manrope, sans-serif; font-weight: 200; font-size: 68px; line-height: 1.04; letter-spacing: -2.5px">How your plan works, <em style="font-family: 'Instrument Serif', serif; font-weight: 400; color: #E3C77A; letter-spacing: 0">step by step.</em></h1>
 <p style="margin: 24px 0 0; max-width: 62ch; font-size: 18px; line-height: 1.6; color: #A6A6AF">We follow one sample family, Ravi and Lakshmi, who have just moved into a new villa near Mambakkam and need interiors. They find you, visit your showroom, get a design and quote, have their kitchen and wardrobes done by your team, and send you their friends. At each step you see what we do, what you do, and the exact message or screen. Start with Launch below, or pick any step on the left.</p>
-<a href="#summary" style="display: inline-flex; align-items: center; gap: 8px; margin-top: 22px; height: 40px; padding: 0 18px; border-radius: 99px; border: 1px solid rgba(227,199,122,.5); color: #E3C77A; font-weight: 600; font-size: 14px; text-decoration: none">Jump to the summary of all steps ↓</a>
+<a href="#flow-cost" style="display: inline-flex; align-items: center; gap: 8px; margin: 22px 10px 0 0; height: 40px; padding: 0 18px; border-radius: 99px; background: #E3C77A; color: #0A0A0C; font-weight: 600; font-size: 14px; text-decoration: none">See the cost</a><a href="#summary" style="display: inline-flex; align-items: center; gap: 8px; margin-top: 22px; height: 40px; padding: 0 18px; border-radius: 99px; border: 1px solid rgba(227,199,122,.5); color: #E3C77A; font-weight: 600; font-size: 14px; text-decoration: none">Jump to the summary of all steps ↓</a>
 <div style="margin-top: 40px; display: flex; flex-wrap: wrap; gap: 16px; align-items: stretch">
 <div style="flex: 1 1 320px; background: #15151A; border: 1px solid rgba(255,255,255,.1); border-radius: 18px; padding: 22px 24px">
 <div style="font-size: 12px; letter-spacing: 1.6px; text-transform: uppercase; color: #E3C77A; font-weight: 600">Your goal</div>
@@ -223,7 +239,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <div style="display: flex; flex-wrap: wrap; gap: 0 6px; border-top: 1px solid rgba(255,255,255,.08)">
 <div id="tabs" style="display: contents"></div>
 </div>
-<p style="margin: 18px 0 0; font-size: 13px; line-height: 1.55; color: #8A8A93">Launch is the first 30 days. Steps 03 to 14 then run every month. Shoots, reels and ad spend are quoted separately.</p>
+<p style="margin: 18px 0 0; font-size: 13px; line-height: 1.55; color: #8A8A93">Launch is the first 30 days. Steps 03 to 14 then run every month. Costs are under "Your investment".</p>
 </nav>
 <main style="flex: 999 1 560px; min-width: 0">
 <div data-flow="start">
@@ -234,7 +250,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <div class="tx">
 <div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">01</div>
 <h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Where you are today</h2>
-<ul class="pts"><li>We checked your Google listing on 11 December</li><li>Customers like your showroom, but the newest review is about 10 months old</li><li>A second listing sends people to the wrong place</li><li>The website is still a template with sample text</li><li>Your homes and interiors, the work that earns the most, are not shown anywhere online</li><li>Interior firms near you show around 60 reviews</li></ul>
+<p class="lead">We check your Google listings, website and nearby competitors before we start</p><ul class="pts"><li>Checked on 11 December</li><li>Customers like your showroom, but the newest review is about 10 months old</li><li>A second listing sends people to the wrong place</li><li>The website is still a template with sample text</li><li>Your homes and interiors, the work that earns the most, are not shown anywhere online</li><li>Interior firms near you show around 60 reviews</li></ul>
 <div class="who"><span><b style="background: #C9A13B"></b>We check</span><span><b style="background: #7FA6E8"></b>You read one page</span></div>
 </div>
 <div class="scr">
@@ -251,7 +267,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <div class="tx">
 <div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">02</div>
 <h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">The first 30 days: we set everything up</h2>
-<ul class="pts"><li>You send photos of finished homes and interiors, your service areas and who handles enquiries</li><li>We fix Google, put up a clean holding page and connect your WhatsApp</li><li>We set up the enquiry tracker for you and your staff</li><li>You make space for interiors at the front of the shop</li><li>All accounts stay in your name</li></ul>
+<p class="lead">In 30 days we fix Google, put up a holding page, connect your WhatsApp and set up your enquiry tracker</p><ul class="pts"><li>You send photos of finished homes and interiors, your service areas and who handles enquiries</li><li>You make space for interiors at the front of the shop</li><li>All accounts stay in your name</li></ul>
 <div class="who"><span><b style="background: #C9A13B"></b>We set up and write</span><span><b style="background: #7FA6E8"></b>You send details, approve once</span></div>
 </div>
 <div class="scr">
@@ -280,7 +296,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <div class="tx">
 <div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">03</div>
 <h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Found when families search for interiors</h2>
-<ul class="pts"><li>We clean up your listings and add interiors and construction</li><li>We post every week: a finished kitchen, a wardrobe, a new display in the shop</li><li>A family searching "interiors Kelambakkam" finds your real work, fresh reviews and a WhatsApp button</li><li>You approve each post</li></ul>
+<p class="lead">We clean up your listings, add interiors and construction, and post every week</p><ul class="pts"><li>Weekly posts: a finished kitchen, a wardrobe, a new display in the shop</li><li>A family searching "interiors Kelambakkam" finds your real work, fresh reviews and a WhatsApp button</li><li>You approve each post</li></ul>
 <div class="who"><span><b style="background: #C9A13B"></b>We fix and post weekly</span><span><b style="background: #E59AB7"></b>Family searches</span></div>
 </div>
 <div class="ph">
@@ -309,7 +325,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <div class="tx">
 <div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">04</div>
 <h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">One website for all three businesses</h2>
-<ul class="pts"><li>A new website from scratch, with your own photos</li><li>Interiors first, with construction and tiles and sanitaryware on the same site</li><li>Real Google reviews and a WhatsApp button on every page</li><li>Every enquiry goes straight into your tracker with name, number and what they need</li></ul>
+<p class="lead">We build you a new website from scratch, with your own photos</p><ul class="pts"><li>Interiors first, with construction and tiles and sanitaryware on the same site</li><li>Real Google reviews and a WhatsApp button on every page</li><li>Every enquiry goes straight into your tracker with name, number and what they need</li></ul>
 <div class="who"><span><b style="background: #C9A13B"></b>We build and keep it updated</span><span><b style="background: #E59AB7"></b>Family enquires</span><span><b style="background: #9AA0AA"></b>Platform files the enquiry</span></div>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: center">
@@ -349,7 +365,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <div class="tx">
 <div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">05</div>
 <h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">New homeowners message you first</h2>
-<ul class="pts"><li>Instagram and Facebook ads show your own finished interiors to families within about 10 km</li><li>Tapping the ad opens a WhatsApp chat with you, so the family writes first</li><li>A few quick questions are answered right away</li><li>The enquiry is marked "from ad"</li><li>You choose the monthly ad budget</li><li>Ads start only after Google and the website are ready</li></ul>
+<p class="lead">We run Instagram and Facebook ads that open a WhatsApp chat with you</p><ul class="pts"><li>The ads show your own finished interiors to families within about 10 km</li><li>The family writes first, so no one gets a message they did not ask for</li><li>A few quick questions are answered right away, and the enquiry is marked "from ad"</li><li>You choose the monthly ad budget</li><li>Ads start only after Google and the website are ready</li></ul>
 <div class="who"><span><b style="background: #C9A13B"></b>We make and run the ads</span><span><b style="background: #E59AB7"></b>Family taps and writes</span><span><b style="background: #9AA0AA"></b>Platform asks and files</span></div>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: center">
@@ -386,7 +402,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <div class="tx">
 <div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">06</div>
 <h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Invited to see your work in person</h2>
-<ul class="pts"><li>After the first call, the family gets a visit time</li><li>A reminder goes the day before</li><li>In the shop they see interiors first, and a TV playing your finished homes and client videos</li><li>We make the videos; you arrange the display</li></ul>
+<p class="lead">We invite every enquiry to your showroom and remind them the day before</p><ul class="pts"><li>After the first call, the family gets a visit time</li><li>In the shop they see interiors first, and a TV playing your finished homes and client videos</li><li>We make the videos; you arrange the display</li></ul>
 <div class="who"><span><b style="background: #9AA0AA"></b>Platform sends the invite and reminder</span><span><b style="background: #C9A13B"></b>We make the TV videos</span><span><b style="background: #7FA6E8"></b>You show them around</span></div>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: center">
@@ -424,7 +440,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <div class="tx">
 <div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">07</div>
 <h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">No enquiry is forgotten after the quote</h2>
-<ul class="pts"><li>Interior jobs take weeks to decide</li><li>Every enquiry sits in one tracker: enquiry, visit, measurement, design, quote, won</li><li>Each has a value and a next call date</li><li>You or your staff get a WhatsApp list of who to call today</li><li>Each month you see how many enquiries became visits, quotes and jobs</li></ul>
+<p class="lead">We track every enquiry and remind you who to call, until it is won or lost</p><ul class="pts"><li>Interior jobs take weeks to decide</li><li>Stages: enquiry, visit, measurement, design, quote, won</li><li>Each enquiry has a value and a next call date</li><li>You or your staff get a WhatsApp list of who to call today</li><li>Each month you see how many enquiries became visits, quotes and jobs</li></ul>
 <div class="who"><span><b style="background: #9AA0AA"></b>Platform reminds you who to call</span><span><b style="background: #7FA6E8"></b>You or your staff call</span><span><b style="background: #C9A13B"></b>We review it with you monthly</span></div>
 </div>
 <div class="scr" style="width: 440px; max-width: 100%">
@@ -452,7 +468,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <div class="tx">
 <div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">08</div>
 <h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Every finished job becomes proof for the next family</h2>
-<ul class="pts"><li>When an interior job is finished, we film a short walk-through with the family, if they agree</li><li>Every client gets the same Google review link from your number</li><li>Their words help the next family decide</li><li>The same works for every home you build</li></ul>
+<p class="lead">We film every finished job and ask every client for a Google review</p><ul class="pts"><li>A short walk-through video with the family, if they agree</li><li>The same Google review link goes to every client, from your number</li><li>Their words help the next family decide</li><li>The same works for every home you build</li></ul>
 <div class="who"><span><b style="background: #7FA6E8"></b>You tell us the date</span><span><b style="background: #C9A13B"></b>We film and write</span><span><b style="background: #E59AB7"></b>Family reviews</span></div>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: center">
@@ -490,7 +506,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <div class="tx">
 <div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">09</div>
 <h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">A problem reaches you, not Google</h2>
-<ul class="pts"><li>If a client replies with a problem, you get an alert at once</li><li>All review messages to them stop</li><li>You call, fix it and tap Resolved</li><li>Only then do they get a short sorry note with the same review link</li><li>We never send the link only to happy clients; Google does not allow that</li></ul>
+<p class="lead">We alert you the moment a client has a problem, before any review request goes out</p><ul class="pts"><li>All review messages to that client stop</li><li>You call, fix it and tap Resolved</li><li>Only then do they get a short sorry note with the same review link</li><li>We never send the link only to happy clients; Google does not allow that</li></ul>
 <div class="who"><span><b style="background: #9AA0AA"></b>Platform alerts you</span><span><b style="background: #7FA6E8"></b>You call and fix</span><span><b style="background: #E59AB7"></b>Client feels heard</span></div>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: center">
@@ -529,7 +545,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <div class="tx">
 <div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">10</div>
 <h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Clients remember you for years</h2>
-<ul class="pts"><li>We record each client's housewarming date, and their wedding anniversary if they share it</li><li>On the day, a warm wish goes from your number in your name</li><li>Only clients who agreed get these</li><li>Anyone can reply STOP</li></ul>
+<p class="lead">We send your wishes on clients' housewarming and wedding anniversaries</p><ul class="pts"><li>We record the housewarming date, and the wedding anniversary if they share it</li><li>The wish goes from your number, in your name</li><li>Only clients who agreed get these, and anyone can reply STOP</li></ul>
 <div class="who"><span><b style="background: #9AA0AA"></b>Platform remembers the dates</span><span><b style="background: #7FA6E8"></b>You approve the wording once</span><span><b style="background: #E59AB7"></b>Client gets your wish</span></div>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: center">
@@ -566,7 +582,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <div class="tx">
 <div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">11</div>
 <h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Your best clients bring the next ones</h2>
-<ul class="pts"><li>Happy clients are your best source of new work</li><li>Each client gets a personal code to share</li><li>A friend's enquiry is marked with who referred them</li><li>The thank-you reward, which you choose, is given once the friend's work starts</li></ul>
+<p class="lead">We give every client a referral code and track who sends you new work</p><ul class="pts"><li>Happy clients are your best source of new work</li><li>A friend's enquiry is marked with who referred them</li><li>The thank-you reward, which you choose, is given once the friend's work starts</li></ul>
 <div class="who"><span><b style="background: #9AA0AA"></b>Platform gives codes and tracks them</span><span><b style="background: #E59AB7"></b>Client tells a friend</span><span><b style="background: #7FA6E8"></b>You choose the reward</span></div>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: center">
@@ -598,7 +614,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <div class="tx">
 <div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">12</div>
 <h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Real interiors, filmed properly</h2>
-<ul class="pts"><li>We plan topics with you and film professionally once a month</li><li>Short reels: an empty room to a finished kitchen, wardrobes before and after, a finished home walk-through</li><li>Your [6] running construction sites give extra footage</li><li>The same clips feed the ads, the website and the shop TV</li></ul>
+<p class="lead">We plan, film and edit reels of your work every month</p><ul class="pts"><li>Short reels: an empty room to a finished kitchen, wardrobes before and after, a finished home walk-through</li><li>Your [6] running construction sites give extra footage</li><li>The same clips feed the ads, the website and the shop TV</li><li>You approve each reel</li></ul>
 <div class="who"><span><b style="background: #C9A13B"></b>We plan, film and edit</span><span><b style="background: #7FA6E8"></b>You approve</span></div>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: center">
@@ -634,7 +650,8 @@ a{color:#E3C77A}a:hover{color:#fff}
 <section class="dbsec">
 <div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">13</div>
 <h2 style="margin: -18px 0 0; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">Everything on one screen</h2>
-<ul class="dblead2"><li>Every enquiry, call and handover on one screen</li><li>What needs you today</li><li>Where enquiries came from, and how many became jobs</li><li>The numbers are placeholders to show the layout, not a forecast</li></ul>
+<p class="lead" style="max-width:66ch">We put every enquiry, job and review on one screen for you</p>
+<ul class="dblead2"><li>Every enquiry, call and handover in one place</li><li>What needs you today</li><li>Where enquiries came from, and how many became jobs</li><li>The numbers are placeholders to show the layout, not a forecast</li></ul>
 <figure class="dbwin">
 <div class="dbbar"><i></i><i></i><i></i><span>Home · [Month]</span><em>Example</em></div>
 <div class="dbapp">
@@ -691,7 +708,7 @@ a{color:#E3C77A}a:hover{color:#fff}
 <div class="tx">
 <div style="font-family: Manrope, sans-serif; font-weight: 200; font-size: 64px; line-height: 1; color: #C9A13B">14</div>
 <h2 style="margin: 14px 0 10px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -.5px">On the 1st: the report, then a call</h2>
-<ul class="pts"><li>On the 1st, a one-page report on WhatsApp</li><li>Enquiries, visits, quotes, jobs won and reviews</li><li>What the ads cost against what they brought</li><li>Then a call: what worked, what didn't, next month's plan</li></ul>
+<p class="lead">We send your report on the 1st and call you to plan the next month</p><ul class="pts"><li>A one-page report on WhatsApp</li><li>Enquiries, visits, quotes, jobs won and reviews</li><li>What the ads cost against what they brought</li><li>Then a call: what worked, what didn't, next month's plan</li></ul>
 <div class="who"><span><b style="background: #C9A13B"></b>We review with you</span><span><b style="background: #9AA0AA"></b>Platform builds the report</span></div>
 </div>
 <div class="ph">
@@ -706,6 +723,28 @@ a{color:#E3C77A}a:hover{color:#fff}
 </section>
 
 </div>
+</div>
+<div data-flow="cost">
+<div style="max-width: 1180px; margin: 0 auto; padding: 56px 32px 0"><div style="font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; color: #E3C77A; font-weight: 600">Flow</div><div style="font-family: Manrope, sans-serif; font-weight: 300; font-size: 40px; letter-spacing: -1px; margin-top: 6px">Your investment</div></div>
+<section class="cost">
+<p class="lead" style="max-width:70ch">Recommended: the Grow + Social plan with Meta ads. The new website is free. All prices are plus GST.</p>
+<div class="cgrid">
+<div class="ccol"><h3>One time</h3>
+<div class="cr"><div><b>New website</b><span>Built from scratch with your photos; enquiries go into your tracker</span><span class="cn">Usually ₹15,000–25,000</span></div><strong>Free</strong></div><div class="cr"><div><b>Google clean-up and setup</b><span>All listings fixed, WhatsApp connected, enquiry tracker set up</span><span class="cn">Waived if you pay 3 months in advance</span></div><strong>₹4,999</strong></div>
+</div>
+<div class="ccol"><h3>Every month</h3>
+<div class="cr"><div><b>Grow + Social plan</b><span>Google posts, reviews, enquiry tracker, wishes, Refer and Earn, one inbox, 12 posts and 4 reels, monthly report and call</span></div><strong>₹18,999</strong></div><div class="cr"><div><b>Meta ads management</b><span>Ads that open WhatsApp, 2–3 new ad designs a month, weekly tuning</span><span class="cn">For ad budgets of ₹10,000–15,000; ₹7,500 for ₹15,001–30,000</span></div><strong>₹4,999</strong></div><div class="cr"><div><b>Website hosting and upkeep</b><span>Kept updated with new work</span></div><strong>₹1,000</strong></div><div class="cr"><div><b>Professional shoot</b><span>Usually one a month, at your sites or showroom</span></div><strong>₹3,000–7,000</strong></div><div class="ctot"><span>Typical month</span><strong>₹28,000–32,000<em>plus GST</em></strong></div>
+</div>
+<div class="ccol"><h3>Paid by you to Meta, at cost</h3>
+<div class="cr"><div><b>Ad budget</b><span>You choose it; you can change it any month</span></div><strong>From ₹10,000</strong></div><div class="cr"><div><b>WhatsApp message fees</b><span>Meta's own rates, about ₹0.12 to ₹0.86 a message</span></div><strong>At cost</strong></div><p class="cnote">We never hold your ad money. Your Meta, Google and WhatsApp accounts stay in your name.</p>
+</div>
+</div>
+<ul class="pts cfoot">
+<li>Smaller start: the Grow plan at ₹9,999 a month, without the posts and reels</li>
+<li>Pay for 12 months in advance and get 2 months free</li>
+<li>We cannot promise a number of enquiries or jobs; the monthly report shows exactly what the money brought</li>
+</ul>
+</section>
 </div>
 
 <div data-flow="all">
@@ -756,7 +795,8 @@ const FLOWS = [
  { id: 'refer', label: 'Refer and Earn', story: 'Ravi\'s cousin does his interiors with you.' },
  { id: 'social', label: 'Reels of your work', story: 'Homes going up, filmed properly.' },
  { id: 'dashboard', label: 'Your dashboard', story: 'Every enquiry and job on one screen.' },
- { id: 'report', label: 'Monthly report and call', story: 'What worked, and next month\'s plan.' }
+ { id: 'report', label: 'Monthly report and call', story: 'What worked, and next month\'s plan.' },
+ { id: 'cost', label: 'Your investment', story: 'What it costs each month.' }
 ];
 // Show only some steps: /digital-marketing/anu-builders?flows=start,found,order
 const want = new URLSearchParams(location.search).get('flows');
@@ -766,7 +806,7 @@ document.querySelectorAll('[data-flow]').forEach(el => { if (el.dataset.flow !==
 const tabsEl = document.getElementById('tabs');
 const btnBase = 'flex: 1 1 220px; display: flex; align-items: center; gap: 12px; text-align: left; cursor: pointer; min-height: 46px; padding: 8px 14px; border-radius: 12px; font: 500 14.5px Inter, sans-serif;';
 function render(tab) {
-  const FIRST = {start:'01',found:'03',website:'04',ads:'05',shop:'06',pipeline:'07',handover:'08',care:'09',wishes:'10',refer:'11',social:'12',dashboard:'13',report:'14'};
+  const FIRST = {start:'01',found:'03',website:'04',ads:'05',shop:'06',pipeline:'07',handover:'08',care:'09',wishes:'10',refer:'11',social:'12',dashboard:'13',report:'14',cost:'₹'};
   const items = [{ id: 'all', label: 'All steps', num: '' }].concat(on.map(f => ({ id: f.id, label: f.label, num: FIRST[f.id] || '' }))).concat([{ id: 'summary', label: 'Summary', num: '\u2211' }]);
   tabsEl.innerHTML = '';
   items.forEach(t => {
