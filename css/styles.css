@@ -849,12 +849,56 @@ a.sky-door:hover .arr { transform: translateY(4px); }
   .steps.five > div:nth-child(5) { --indent: 40px; }
 }
 
-/* What we do in each step: a short checklist under the line (1 Jan 2027). Wording is in the page's .html */
-.steps > div { max-width: 760px; }
-.steps b { grid-row: span 3; }
+/* Step numbers: bigger, level with the heading, clear of the gold line (1 Jan 2027) */
+.steps { --step-h: clamp(26px, 3vw, 38px); }
+.steps > div { grid-template-columns: 76px minmax(0, 1fr); }
+.steps h3 { line-height: 1.2; }
+.steps b { grid-row: 1; align-self: start; padding: 0 0 0 16px; font-size: 24px; font-weight: 500; letter-spacing: .04em; line-height: calc(var(--step-h) * 1.2); font-variant-numeric: tabular-nums; }
+.steps b::after { left: -6.5px; top: calc(50% - 2.5px); }
+.steps h3, .steps p, .step-list { grid-column: 2; }
+
+/* What we do in each step. Wording is in the page's .html (.step-list).
+   Default: a card on the right when you hover a step (tap opens it in place on small screens).
+   The "Detailed view" switch adds .detail and shows every list. */
+.steps-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 0 0 30px; }
+.steps-hint { font-size: 14px; color: var(--muted); }
+.steps-hint .tap { display: none; }
+.steps-switch { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; margin-left: auto; padding: 0; background: none; border: 0; color: var(--text); font: inherit; font-size: 15px; cursor: pointer; }
+.steps-switch i { position: relative; width: 44px; height: 24px; border-radius: 999px; background: rgba(255,255,255,.1); border: 1px solid var(--line-strong); transition: background .25s ease, border-color .25s ease; }
+.steps-switch i::after { content: ''; position: absolute; left: 3px; top: 3px; width: 16px; height: 16px; border-radius: 50%; background: var(--text); transition: transform .25s var(--ease), background .25s ease; }
+.steps-switch[aria-checked="true"] i { background: var(--gold); border-color: var(--gold); }
+.steps-switch[aria-checked="true"] i::after { transform: translateX(20px); background: var(--ink); }
+.step-btn { all: unset; cursor: pointer; transition: color .2s ease; }
+.step-btn:focus-visible { outline: 2px solid var(--gold-light); outline-offset: 6px; border-radius: 4px; }
+.steps > div:hover .step-btn, .steps > .open .step-btn { color: var(--gold-light); }
 .step-list { list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 28px; }
-.step-list li { position: relative; padding-left: 22px; font-size: 15px; line-height: 1.45; color: #D0D0D6; transition: opacity .5s ease, transform .5s var(--ease); transition-delay: calc(.9s + var(--i) * .07s); }
+.step-list li { position: relative; padding-left: 22px; font-size: 15px; line-height: 1.45; color: #D0D0D6; }
 .step-list li::before { content: ''; position: absolute; left: 2px; top: .38em; width: 10px; height: 5px; border-left: 1.6px solid var(--gold-light); border-bottom: 1.6px solid var(--gold-light); transform: rotate(-45deg); }
-.js .steps > .reveal:not(.is-in) .step-list li { opacity: 0; transform: translateY(8px); }
-@media (max-width: 860px) { .step-list { grid-template-columns: minmax(0, 1fr); gap: 8px; } }
-@media (prefers-reduced-motion: reduce) { .step-list li { transition: none; } .js .steps > .reveal:not(.is-in) .step-list li { opacity: 1; transform: none; } }
+.steps.detail > div { max-width: 760px; }
+.steps.detail .step-list li { animation: stepIn .45s var(--ease) both; animation-delay: calc(var(--i) * .04s); }
+@keyframes stepIn { from { opacity: 0; transform: translateY(8px); } }
+.steps.ready:not(.detail) > div { max-width: 540px; }
+.steps.ready:not(.detail) p { max-width: 380px; }
+@media (min-width: 861px) { /* gentler staircase, so the card on the right never covers a step */
+  .steps > div:nth-child(2) { --indent: 9%; } .steps > div:nth-child(3) { --indent: 18%; } .steps > div:nth-child(4) { --indent: 27%; }
+  .steps.five > div:nth-child(2) { --indent: 6.5%; } .steps.five > div:nth-child(3) { --indent: 13%; } .steps.five > div:nth-child(4) { --indent: 19.5%; } .steps.five > div:nth-child(5) { --indent: 26%; }
+}
+@media (min-width: 1181px) {
+  .steps.ready:not(.detail) .step-list { position: absolute; z-index: 5; right: 0; top: var(--pop-top, 0); width: 340px; margin: 0; padding: 22px 24px 24px; grid-template-columns: 1fr; gap: 10px; background: #1A1A20; border: 1px solid rgba(227,199,122,.45); border-radius: 16px; box-shadow: 0 26px 60px rgba(0,0,0,.6); opacity: 0; visibility: hidden; transform: translateX(-14px); transition: opacity .22s ease, transform .3s var(--ease), visibility 0s .22s; pointer-events: none; }
+  .steps.ready:not(.detail) .step-list::before { content: attr(data-title); font-family: var(--font-display); font-size: 18px; color: var(--gold-light); margin-bottom: 4px; }
+  .steps.ready:not(.detail) .step-list::after { content: ''; position: absolute; left: -7px; top: var(--pop-arrow, 50%); width: 12px; height: 12px; background: #1A1A20; border-left: 1px solid rgba(227,199,122,.45); border-bottom: 1px solid rgba(227,199,122,.45); transform: rotate(45deg); }
+  .steps.ready:not(.detail) > .open .step-list { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+}
+@media (max-width: 1180px) {
+  .steps-hint .hov { display: none; } .steps-hint .tap { display: inline; }
+  .steps.ready:not(.detail) .step-list { display: none; grid-template-columns: 1fr; padding: 16px 18px; border: 1px solid rgba(227,199,122,.4); border-radius: 14px; background: #1A1A20; }
+  .steps.ready:not(.detail) > .open .step-list { display: grid; animation: stepIn .3s var(--ease); }
+}
+@media (max-width: 860px) {
+  .steps > div { grid-template-columns: 44px minmax(0, 1fr); column-gap: 8px; }
+  .steps b { padding-left: 11px; font-size: 19px; letter-spacing: 0; }
+  .step-list { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .steps-bar { margin-bottom: 24px; }
+  .steps-hint { font-size: 13.5px; } .steps-switch { font-size: 14px; white-space: nowrap; }
+}
+@media (prefers-reduced-motion: reduce) { .step-list, .step-list li { animation: none !important; transition: none !important; } }

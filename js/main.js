@@ -276,7 +276,7 @@
       // M at 01, then for each next step: straight down, then across to its number
       nums.forEach(function (b, i) {
         var r = b.getBoundingClientRect();
-        var x = r.left - box.left - 5, y = r.top - box.top + 15;
+        var x = r.left - box.left - 4, y = r.top - box.top + r.height / 2;
         d += i === 0 ? 'M' + x + ' ' + y : ' V' + y + ' H' + x;
       });
       svg.setAttribute('width', box.width); svg.setAttribute('height', box.height);
@@ -295,6 +295,55 @@
       var sIO = new IntersectionObserver(function (en) { if (en[0].isIntersecting) { steps.classList.add('drawn'); setTimeout(draw, 1300); setTimeout(draw, 2800); sIO.disconnect(); } }, { threshold: 0.08 });
       sIO.observe(steps);
     } else steps.classList.add('drawn');
+
+    // What we do in each step: a card on hover (wide screens), tap to open (small screens),
+    // and a "Detailed view" switch that shows every list at once.
+    var items = $$(':scope > div', steps).filter(function (d) { return $('.step-list', d); });
+    if (!items.length) return;
+    var bar = document.createElement('div');
+    bar.className = 'steps-bar';
+    bar.innerHTML = '<span class="steps-hint"><span class="hov">Hover over a step for the details.</span><span class="tap">Tap a step for details.</span></span>' +
+      '<button class="steps-switch" type="button" role="switch" aria-checked="false">Detailed view<i aria-hidden="true"></i></button>';
+    steps.parentNode.insertBefore(bar, steps);
+    steps.classList.add('ready');
+    var wide = window.matchMedia('(min-width: 1181px)'), sw = $('.steps-switch', bar), hint = $('.steps-hint', bar);
+    function open(item) {
+      items.forEach(function (d) { var on = d === item; d.classList.toggle('open', on); $('.step-btn', d).setAttribute('aria-expanded', on ? 'true' : 'false'); });
+      if (item && wide.matches) {
+        var list = $('.step-list', item), h = $('h3', item);
+        var mid = h.getBoundingClientRect().top - steps.getBoundingClientRect().top + h.offsetHeight / 2;
+        // keep the card on screen and inside the staircase
+        // (the last 110px of the window hold the floating "Talk to us" button)
+        var above = steps.getBoundingClientRect().top, H = list.offsetHeight;
+        var top = Math.min(mid - 60, steps.offsetHeight - H, window.innerHeight - 110 - above - H);
+        top = Math.max(top, 84 - above, mid + 40 - H);
+        list.style.setProperty('--pop-top', top + 'px');
+        list.style.setProperty('--pop-arrow', (mid - top - 6) + 'px');
+      }
+      if (!wide.matches) draw();
+    }
+    items.forEach(function (d, i) {
+      var h = $('h3', d), list = $('.step-list', d);
+      list.id = list.id || 'step-list-' + i;
+      list.setAttribute('data-title', 'What we do: ' + h.textContent.toLowerCase());
+      h.innerHTML = '<button class="step-btn" type="button" aria-expanded="false" aria-controls="' + list.id + '">' + h.innerHTML + '</button>';
+      d.addEventListener('mouseenter', function () { if (wide.matches && !steps.classList.contains('detail')) open(d); });
+      d.addEventListener('mouseleave', function () { if (wide.matches) open(null); });
+      var b = $('.step-btn', d);
+      b.addEventListener('focus', function () { if (wide.matches && !steps.classList.contains('detail')) open(d); });
+      b.addEventListener('blur', function () { if (wide.matches) open(null); });
+      d.addEventListener('click', function () {
+        if (steps.classList.contains('detail')) return;
+        if (wide.matches) open(d); else open(d.classList.contains('open') ? null : d);
+      });
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') open(null); });
+    sw.addEventListener('click', function () {
+      var on = steps.classList.toggle('detail');
+      sw.setAttribute('aria-checked', on ? 'true' : 'false');
+      hint.style.visibility = on ? 'hidden' : '';
+      open(null); draw();
+    });
   });
 
   // Phones: the "Where are you today?" strip gives a little pull to the right and springs
