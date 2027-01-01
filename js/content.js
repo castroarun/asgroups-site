@@ -41,7 +41,7 @@ window.SITE = {
     {
       id: 'setup',
       page: 'business-setup.html',
-      name: 'Business Launch',
+      name: 'Business Setup & Launch',
       short: 'Business launch',
       line: 'From first plan to opening day — costs, licences, GST registration, vendors, people and launch.',
       image: 'assets/img/tintin.webp',
@@ -53,7 +53,7 @@ window.SITE = {
     {
       id: 'marketing',
       page: 'digital-marketing.html',
-      name: 'Business Growth',
+      name: 'Business Growth & Digital Marketing',
       short: 'Business growth',
       line: 'Digital marketing that brings customers to your door — with a clear monthly plan and a simple report, so you always see what’s working.',
       image: 'assets/img/flyer.webp',
@@ -105,5 +105,5 @@ window.SITE = {
   ],
 
   /* Reasons in the enquiry pop-up. */
-  reasons: ['Business launch', 'Business growth', 'Franchise or partnership', 'Jobs & careers (students)', 'General enquiry']
+  reasons: ['Business setup & launch', 'Growth & digital marketing', 'Franchise or partnership', 'Jobs & careers (students)', 'General enquiry']
 };

@@ -834,3 +834,17 @@ a.sky-door:hover .arr { transform: translateY(4px); }
 .vbox figcaption { color: #D0D0D6; font-size: 14px; text-align: center; max-width: 460px; }
 .vbox-x { position: absolute; top: 16px; right: 16px; background: rgba(255,255,255,.08); }
 @media (max-width: 860px) { .story:has(.story-media) .play { width: 52px; height: 52px; right: 14px; bottom: 16px; } .story:has(.story-media) .cap { padding-right: 76px; } .vbox video { height: min(76vh, 720px); } }
+
+/* Five steps (home and Business Setup & Launch): smaller indents so the fifth fits (1 Jan 2027) */
+.steps.five > div:nth-child(2) { --indent: 9%; }
+.steps.five > div:nth-child(3) { --indent: 18%; }
+.steps.five > div:nth-child(4) { --indent: 27%; }
+.steps.five > div:nth-child(5) { --indent: 36%; transition-delay: 1s; }
+.steps.five > div:nth-child(5) h3::after { transition-delay: 1.45s; }
+.steps.five > div:nth-child(5) h3::before { transition-delay: 2.4s; }
+@media (max-width: 860px) {
+  .steps.five > div:nth-child(2) { --indent: 10px; }
+  .steps.five > div:nth-child(3) { --indent: 20px; }
+  .steps.five > div:nth-child(4) { --indent: 30px; }
+  .steps.five > div:nth-child(5) { --indent: 40px; }
+}
