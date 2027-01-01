@@ -37,6 +37,7 @@ The website for AS Groups, Management & Business Consultant, Chennai. It is a pl
 | Header menu items | `js/main.js` → `NAV` | |
 | Footer | `js/main.js` → "shared footer" | |
 | Page wording | That page's `.html` file | |
+| What we do in each step (Consultation, Planning…) | `.step-list` in `index.html`, `business-setup.html` and `digital-marketing.html` | The home and setup pages share the same five steps, so change both. |
 | Photos | `assets/img/` | Keep the same file name, or update the `src` in the page. Use `.webp`, about 1600px wide. |
 
 Anything in `[square brackets]` is a placeholder still to be confirmed. It shows on the site in gold so it is easy to spot.

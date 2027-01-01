@@ -848,3 +848,13 @@ a.sky-door:hover .arr { transform: translateY(4px); }
   .steps.five > div:nth-child(4) { --indent: 30px; }
   .steps.five > div:nth-child(5) { --indent: 40px; }
 }
+
+/* What we do in each step: a short checklist under the line (1 Jan 2027). Wording is in the page's .html */
+.steps > div { max-width: 760px; }
+.steps b { grid-row: span 3; }
+.step-list { list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 28px; }
+.step-list li { position: relative; padding-left: 22px; font-size: 15px; line-height: 1.45; color: #D0D0D6; transition: opacity .5s ease, transform .5s var(--ease); transition-delay: calc(.9s + var(--i) * .07s); }
+.step-list li::before { content: ''; position: absolute; left: 2px; top: .38em; width: 10px; height: 5px; border-left: 1.6px solid var(--gold-light); border-bottom: 1.6px solid var(--gold-light); transform: rotate(-45deg); }
+.js .steps > .reveal:not(.is-in) .step-list li { opacity: 0; transform: translateY(8px); }
+@media (max-width: 860px) { .step-list { grid-template-columns: minmax(0, 1fr); gap: 8px; } }
+@media (prefers-reduced-motion: reduce) { .step-list li { transition: none; } .js .steps > .reveal:not(.is-in) .step-list li { opacity: 1; transform: none; } }

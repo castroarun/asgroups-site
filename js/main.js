@@ -292,7 +292,7 @@
     window.addEventListener('resize', draw);
     window.addEventListener('load', draw);
     if ('IntersectionObserver' in window) {
-      var sIO = new IntersectionObserver(function (en) { if (en[0].isIntersecting) { steps.classList.add('drawn'); setTimeout(draw, 1300); setTimeout(draw, 2800); sIO.disconnect(); } }, { threshold: 0.3 });
+      var sIO = new IntersectionObserver(function (en) { if (en[0].isIntersecting) { steps.classList.add('drawn'); setTimeout(draw, 1300); setTimeout(draw, 2800); sIO.disconnect(); } }, { threshold: 0.08 });
       sIO.observe(steps);
     } else steps.classList.add('drawn');
   });
