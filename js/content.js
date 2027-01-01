@@ -43,10 +43,10 @@ window.SITE = {
       page: 'business-setup.html',
       name: 'Business Setup & Launch',
       short: 'Business launch',
-      line: 'From first plan to opening day — costs, licences, GST registration, vendors, people and launch.',
+      line: 'From choosing the business and the location to opening day — costs, licences, vendors, people and launch.',
       image: 'assets/img/tintin.webp',
       imageAlt: 'Tintin burger outlet, set up by AS Groups',
-      services: ['Business setup', 'Project planning', 'Licences & GST registration', 'End-to-end execution', 'Startup solutions', 'Restaurant, tea shop & hospital setup'],
+      services: ['Business setup', 'Business idea & location scouting', 'Project planning', 'Licences, GST & trademark', 'End-to-end execution', 'Startup solutions', 'Restaurant, tea shop & hospital setup'],
       hot: ['Business setup'],
       live: 4, progress: 1
     },
