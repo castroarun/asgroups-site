@@ -239,7 +239,7 @@
     },
     testimonials: function () {
       var goldRun = '<span>IN THEIR OWN WORDS</span><i>✦</i><span>TOGETHER WE GROW</span><i>✦</i><span>YOUR GROWTH, OUR COMMITMENT</span><i>✦</i>';
-      var darkRun = '<span>Setup</span><i>·</i><span>Marketing</span><i>·</i><span>Hospitality</span><i>·</i><span>Healthcare</span><i>·</i><span>Franchise</span><i>·</i><span>Growth</span><i>·</i>';
+      var darkRun = '<span>Launch</span><i>·</i><span>Licences</span><i>·</i><span>Marketing</span><i>·</i><span>Branding</span><i>·</i><span>Franchise</span><i>·</i><span>Growth</span><i>·</i>';
       function rep(s, n) { var o = ''; for (var i = 0; i < n; i++) o += s; return o; }
       return '<div class="ribbons" aria-hidden="true"><div class="ribbon dark"><div class="track">' + rep(darkRun, 6) + '</div></div>' +
         '<div class="ribbon gold"><div class="track">' + rep(goldRun, 6) + '</div></div></div>' +

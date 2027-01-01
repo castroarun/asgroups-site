@@ -8,7 +8,7 @@
 - Project places, dates and photos; Balaji's surname and permission
 - Customer video(s) for the client stories
 - Reply time ([24 hours])
-- Vertical 2 and 3 Live / In progress counts
+- Business Growth: Live count
 - Careers roles; About timeline years; health camp role
 - Confirm the flyer was designed by AS Groups
 - Detailed view: [PRICE] for Start, Build, Grow and Promote

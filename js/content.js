@@ -30,49 +30,37 @@ window.SITE = {
   numbers: [
     { value: 4, suffix: '+', label: 'Businesses set up' },
     { value: 2, suffix: '', label: 'Projects in progress' },
-    { value: 3, suffix: '', label: 'Areas of focus' },
+    { value: 2, suffix: '', label: 'Areas of focus' },
     { value: 2020, from: 2000, suffix: '', label: 'On the ground in Chennai since' }
   ],
 
-  /* The three verticals. `page` is the file each one links to.
+  /* The two verticals (hospitality was merged into them, 1 Jan 2027). `page` is the file each one links to.
      `live` / `progress` are the counters on the card; use null
      until the real number is known (shows as [00]). */
   verticals: [
     {
       id: 'setup',
       page: 'business-setup.html',
-      name: 'Business Setup & Growth',
-      short: 'Business setup',
-      line: 'From first plan to opening day — and the scaling, franchising and partnerships after it.',
+      name: 'Business Launch',
+      short: 'Business launch',
+      line: 'From first plan to opening day — costs, licences, GST registration, vendors, people and launch.',
       image: 'assets/img/tintin.webp',
       imageAlt: 'Tintin burger outlet, set up by AS Groups',
-      services: ['Business setup', 'Project planning', 'End-to-end execution', 'Startup solutions', 'Franchise development', 'Strategic partnerships'],
+      services: ['Business setup', 'Project planning', 'Licences & GST registration', 'End-to-end execution', 'Startup solutions', 'Restaurant, tea shop & hospital setup'],
       hot: ['Business setup'],
       live: 4, progress: 1
     },
     {
       id: 'marketing',
       page: 'digital-marketing.html',
-      name: 'Digital Marketing & Brand Growth',
-      short: 'Marketing & branding',
+      name: 'Business Growth',
+      short: 'Business growth',
       line: 'Digital marketing that brings customers to your door — with a clear monthly plan and a simple report, so you always see what’s working.',
       image: 'assets/img/flyer.webp',
       imageAlt: 'A marketing flyer',
       imageNote: '[Confirm: flyer designed by AS Groups?]',
-      services: ['Digital marketing', 'Social media & content', 'Ads on Meta & Google', 'Google Business Profile & local SEO', 'WhatsApp marketing', 'Brand strategy', 'Physical marketing', 'Websites & apps'],
+      services: ['Digital marketing', 'Social media & content', 'Ads on Meta & Google', 'Google Business Profile & local SEO', 'WhatsApp marketing', 'Brand strategy', 'Physical marketing', 'Websites & apps', 'Operational management', 'Franchise & partnerships'],
       hot: ['Digital marketing'],
-      live: null, progress: null
-    },
-    {
-      id: 'hospitality',
-      page: 'hospitality-healthcare.html',
-      name: 'Hospitality & Healthcare',
-      short: 'Hospital or restaurant setup',
-      line: 'Cafés, restaurants, tea shops and hospitals — set up, branded and run well.',
-      image: 'assets/img/healthcamp.webp',
-      imageAlt: 'Health camp with Thangam Hospitals',
-      services: ['Hospital setup', 'Hospital branding', 'Tea shop & restaurant consulting', 'Operational management'],
-      hot: [],
       live: null, progress: 1
     }
   ],
@@ -90,12 +78,12 @@ window.SITE = {
       line: 'Set up and handed over on time', place: '[Place]', when: '[Month]', image: null
     },
     {
-      name: '[Interior décor studio]', vertical: 'setup', kind: 'Growth partner', status: 'progress',
+      name: '[Interior décor studio]', vertical: 'marketing', kind: 'Growth partner', status: 'progress',
       line: 'Existing business — AS Groups joining as growth partner', place: '', when: '[Expected month]', image: null
     },
     {
-      name: '[Tea shop name]', vertical: 'hospitality', kind: 'Hospitality', status: 'progress',
-      line: 'New hospitality outlet, setup underway', place: '[Place]', when: '[Expected opening]', image: null
+      name: '[Tea shop name]', vertical: 'setup', kind: 'Business setup', status: 'progress',
+      line: 'New tea shop, setup underway', place: '[Place]', when: '[Expected opening]', image: null
     }
   ],
 
@@ -117,5 +105,5 @@ window.SITE = {
   ],
 
   /* Reasons in the enquiry pop-up. */
-  reasons: ['Business setup', 'Marketing & branding', 'Hospital or restaurant setup', 'Franchise or partnership', 'Jobs & careers (students)', 'General enquiry']
+  reasons: ['Business launch', 'Business growth', 'Franchise or partnership', 'Jobs & careers (students)', 'General enquiry']
 };
